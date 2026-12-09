@@ -1,0 +1,20 @@
+{
+  "type": "FeatureCollection",
+  "name": "PR-01_cabo_rojo_guanica",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "aoi_id": "PR-01",
+        "name": "Cabo Rojo – Guánica",
+        "country": "Puerto Rico",
+        "use_case": "Coactive pilot",
+        "description": "Southwest-coast nearshore waters from Boquerón and the Cabo Rojo headland east to Guánica Bay, about 41 x 28 km. Straddles the coast so OLCI 300 m detection has open water inside the AOI after the land and coastal buffer mask. Shares its eastern edge with PR-02 (no overlap)."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-67.25, 17.78], [-66.86, 17.78], [-66.86, 18.03], [-67.25, 18.03], [-67.25, 17.78]]]
+      }
+    }
+  ]
+}

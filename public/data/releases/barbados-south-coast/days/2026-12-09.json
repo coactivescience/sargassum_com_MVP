@@ -1,0 +1,354 @@
+{
+  "date": "2026-12-09",
+  "sample": true,
+  "severity": "high",
+  "hotspots": [
+    {
+      "lat": 12.5209,
+      "lon": -58.244,
+      "weight": 0.86,
+      "coastal_arrival_prob": 35.4
+    },
+    {
+      "lat": 12.4388,
+      "lon": -58.1648,
+      "weight": 1.23,
+      "coastal_arrival_prob": 16.1
+    },
+    {
+      "lat": 12.7348,
+      "lon": -57.961,
+      "weight": 1.07,
+      "coastal_arrival_prob": 70.9
+    },
+    {
+      "lat": 12.9401,
+      "lon": -57.445,
+      "weight": 1.06,
+      "coastal_arrival_prob": 84.6
+    },
+    {
+      "lat": 12.4068,
+      "lon": -58.702,
+      "weight": 1.08,
+      "coastal_arrival_prob": 81.6
+    },
+    {
+      "lat": 12.081,
+      "lon": -58.8142,
+      "weight": 1.53,
+      "coastal_arrival_prob": 49.4
+    },
+    {
+      "lat": 12.7985,
+      "lon": -57.0744,
+      "weight": 1.48,
+      "coastal_arrival_prob": 55.5
+    },
+    {
+      "lat": 12.7228,
+      "lon": -57.4045,
+      "weight": 2.17,
+      "coastal_arrival_prob": 62.4
+    },
+    {
+      "lat": 12.0006,
+      "lon": -57.7709,
+      "weight": 1.68,
+      "coastal_arrival_prob": 3.3
+    },
+    {
+      "lat": 11.7666,
+      "lon": -58.8245,
+      "weight": 1.56,
+      "coastal_arrival_prob": 29.9
+    },
+    {
+      "lat": 11.9989,
+      "lon": -58.7713,
+      "weight": 0.51,
+      "coastal_arrival_prob": 7.4
+    },
+    {
+      "lat": 12.2747,
+      "lon": -57.5909,
+      "weight": 0.49,
+      "coastal_arrival_prob": 71.2
+    },
+    {
+      "lat": 12.1375,
+      "lon": -57.4001,
+      "weight": 0.31,
+      "coastal_arrival_prob": 35.2
+    },
+    {
+      "lat": 12.288,
+      "lon": -58.0488,
+      "weight": 1.88,
+      "coastal_arrival_prob": 14.3
+    },
+    {
+      "lat": 11.7662,
+      "lon": -58.4392,
+      "weight": 0.67,
+      "coastal_arrival_prob": 3.7
+    },
+    {
+      "lat": 12.9121,
+      "lon": -57.4908,
+      "weight": 0.47,
+      "coastal_arrival_prob": 80.1
+    },
+    {
+      "lat": 12.8121,
+      "lon": -58.7986,
+      "weight": 1.03,
+      "coastal_arrival_prob": 43.5
+    },
+    {
+      "lat": 12.6364,
+      "lon": -57.4982,
+      "weight": 0.94,
+      "coastal_arrival_prob": 85.6
+    },
+    {
+      "lat": 12.3032,
+      "lon": -57.9566,
+      "weight": 1.04,
+      "coastal_arrival_prob": 55.4
+    },
+    {
+      "lat": 12.5929,
+      "lon": -57.7947,
+      "weight": 2.04,
+      "coastal_arrival_prob": 40.6
+    },
+    {
+      "lat": 12.364,
+      "lon": -57.7593,
+      "weight": 0.75,
+      "coastal_arrival_prob": 18
+    },
+    {
+      "lat": 12.6756,
+      "lon": -57.7157,
+      "weight": 0.9,
+      "coastal_arrival_prob": 59.9
+    },
+    {
+      "lat": 12.3679,
+      "lon": -57.7544,
+      "weight": 0.45,
+      "coastal_arrival_prob": 69.7
+    },
+    {
+      "lat": 12.3474,
+      "lon": -57.6859,
+      "weight": 1.63,
+      "coastal_arrival_prob": 8.9
+    }
+  ],
+  "forecast": {
+    "model": "sample",
+    "arrival_probability_pct": 87,
+    "days_until_peak_impact": 2,
+    "impact_by_day": [
+      {
+        "day": 1,
+        "impact_pct": 84.6
+      },
+      {
+        "day": 2,
+        "impact_pct": 87
+      },
+      {
+        "day": 3,
+        "impact_pct": 76.5
+      },
+      {
+        "day": 4,
+        "impact_pct": 55.8
+      },
+      {
+        "day": 5,
+        "impact_pct": 31.8
+      },
+      {
+        "day": 6,
+        "impact_pct": 19.1
+      },
+      {
+        "day": 7,
+        "impact_pct": 13.2
+      },
+      {
+        "day": 8,
+        "impact_pct": 8.9
+      },
+      {
+        "day": 9,
+        "impact_pct": 6.5
+      },
+      {
+        "day": 10,
+        "impact_pct": 8
+      },
+      {
+        "day": 11,
+        "impact_pct": 13.2
+      },
+      {
+        "day": 12,
+        "impact_pct": 17.5
+      },
+      {
+        "day": 13,
+        "impact_pct": 18.2
+      },
+      {
+        "day": 14,
+        "impact_pct": 15.9
+      },
+      {
+        "day": 15,
+        "impact_pct": 10.9
+      },
+      {
+        "day": 16,
+        "impact_pct": 10.1
+      },
+      {
+        "day": 17,
+        "impact_pct": 7.9
+      },
+      {
+        "day": 18,
+        "impact_pct": 6.9
+      },
+      {
+        "day": 19,
+        "impact_pct": 8.3
+      },
+      {
+        "day": 20,
+        "impact_pct": 6.7
+      },
+      {
+        "day": 21,
+        "impact_pct": 6.6
+      }
+    ],
+    "drift_centroids": [
+      {
+        "day": 0,
+        "lat": 12.352,
+        "lon": -57.9597
+      },
+      {
+        "day": 1,
+        "lat": 12.4086,
+        "lon": -58.0354
+      },
+      {
+        "day": 2,
+        "lat": 12.4646,
+        "lon": -58.1112
+      },
+      {
+        "day": 3,
+        "lat": 12.5197,
+        "lon": -58.1869
+      },
+      {
+        "day": 4,
+        "lat": 12.5733,
+        "lon": -58.2626
+      },
+      {
+        "day": 5,
+        "lat": 12.625,
+        "lon": -58.3384
+      },
+      {
+        "day": 6,
+        "lat": 12.6744,
+        "lon": -58.4141
+      },
+      {
+        "day": 7,
+        "lat": 12.7212,
+        "lon": -58.4898
+      },
+      {
+        "day": 8,
+        "lat": 12.7652,
+        "lon": -58.5655
+      },
+      {
+        "day": 9,
+        "lat": 12.806,
+        "lon": -58.6413
+      },
+      {
+        "day": 10,
+        "lat": 12.8435,
+        "lon": -58.717
+      },
+      {
+        "day": 11,
+        "lat": 12.8777,
+        "lon": -58.7927
+      },
+      {
+        "day": 12,
+        "lat": 12.9085,
+        "lon": -58.8684
+      },
+      {
+        "day": 13,
+        "lat": 12.9361,
+        "lon": -58.9442
+      },
+      {
+        "day": 14,
+        "lat": 12.9606,
+        "lon": -59.0199
+      },
+      {
+        "day": 15,
+        "lat": 12.9821,
+        "lon": -59.0956
+      },
+      {
+        "day": 16,
+        "lat": 13.0011,
+        "lon": -59.1714
+      },
+      {
+        "day": 17,
+        "lat": 13.0177,
+        "lon": -59.2471
+      },
+      {
+        "day": 18,
+        "lat": 13.0325,
+        "lon": -59.3228
+      },
+      {
+        "day": 19,
+        "lat": 13.0458,
+        "lon": -59.3985
+      },
+      {
+        "day": 20,
+        "lat": 13.0582,
+        "lon": -59.4743
+      },
+      {
+        "day": 21,
+        "lat": 13.07,
+        "lon": -59.55
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "sargassum-com-mvp",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "sample-data": "node scripts/make-sample-data.mjs",
+    "dev": "node scripts/make-sample-data.mjs && node scripts/serve.mjs",
+    "start": "node scripts/serve.mjs",
+    "test": "node --test \"tests/*.test.mjs\""
+  }
+}

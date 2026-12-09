@@ -1,0 +1,11 @@
+[
+  { "slug": "cancun-hotel-zone", "name": "Cancún Hotel Zone", "region": "Quintana Roo, Mexico", "lat": 21.09, "lon": -86.765, "aoi_id": "MX-QR-01", "beach_m": 640, "popular": true },
+  { "slug": "playa-del-carmen", "name": "Playa del Carmen", "region": "Quintana Roo, Mexico", "lat": 20.63, "lon": -87.07, "aoi_id": null, "beach_m": 640, "popular": true },
+  { "slug": "tulum", "name": "Tulum", "region": "Quintana Roo, Mexico", "lat": 20.21, "lon": -87.43, "aoi_id": null, "beach_m": 500, "popular": true },
+  { "slug": "punta-cana-bavaro", "name": "Punta Cana – Bávaro", "region": "Dominican Republic", "lat": 18.62, "lon": -68.36, "aoi_id": null, "beach_m": 800, "popular": true },
+  { "slug": "bayahibe", "name": "Bayahibe", "region": "Dominican Republic", "lat": 18.37, "lon": -68.84, "aoi_id": null, "beach_m": 400, "popular": true },
+  { "slug": "cabo-rojo-guanica", "name": "Cabo Rojo – Guánica", "region": "Puerto Rico", "lat": 17.95, "lon": -67.05, "aoi_id": "PR-01", "beach_m": 450, "popular": true },
+  { "slug": "ponce-guayanilla", "name": "Ponce – Guayanilla", "region": "Puerto Rico", "lat": 17.97, "lon": -66.70, "aoi_id": "PR-02", "beach_m": 300, "popular": false },
+  { "slug": "miami-beach", "name": "Miami Beach", "region": "Florida", "lat": 25.79, "lon": -80.13, "aoi_id": null, "beach_m": 700, "popular": true },
+  { "slug": "barbados-south-coast", "name": "Barbados south coast", "region": "Barbados", "lat": 13.07, "lon": -59.55, "aoi_id": null, "beach_m": 500, "popular": true }
+]
