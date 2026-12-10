@@ -146,8 +146,6 @@ mark { background: var(--mint); color: inherit; padding: 0 .12em; border-radius:
 .leaflet-container { font: inherit; }
 .leaflet-control-attribution { background: #ffffffb3 !important; border-radius: 8px 0 0 0; }
 
-.trust { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 40px; padding-top: 28px; padding-bottom: 48px; color: var(--forest-70); font-family: var(--font-head); font-weight: 700; font-size: 1.05rem; letter-spacing: -0.01em; }
-.trust .mono { font-family: var(--font-mono); font-weight: 500; font-size: .72rem; }
 
 .slab { border-radius: var(--radius-lg); padding: var(--pad-m); }
 .slab-tight { padding: var(--pad-s); }
@@ -251,8 +249,13 @@ a.card:hover .arrow { transform: translateX(3px); }
 .nearby u { color: var(--muted); font-size: .9rem; }
 .nearby-icon { width: 46px; height: 46px; border-radius: 14px; background: var(--mint); display: grid; place-items: center; flex: none; }
 .nearby-icon .lock { width: 20px; height: 20px; }
-.ad-slot { border: 1.5px dashed var(--forest-10); border-radius: var(--radius-md); padding: 28px; text-align: center; color: var(--muted); }
-.ad-slot p { margin: 6px 0 0; }
+
+/* ------------------------------------------------ sign in */
+.signin { padding-bottom: var(--pad-l); }
+.signin-form { display: flex; flex-direction: column; gap: 8px; margin: 24px 0 16px; }
+.signin-form label { font-weight: 600; font-size: .9rem; }
+.signin-form input, .signin-form select { padding: 12px 18px; border: var(--border); border-radius: var(--radius-pill); font: inherit; margin-bottom: 8px; }
+.signin-form .btn { margin-top: 8px; }
 
 /* ------------------------------------------------ pricing */
 .page-title { font-size: clamp(2.2rem, 4.6vw, 3.6rem); max-width: 980px; }
@@ -312,9 +315,6 @@ td { padding: 14px 18px; border-top: 1px solid var(--forest-5); }
 .rule-form { display: flex; align-items: center; gap: 8px; font-size: .88rem; flex-wrap: wrap; margin-top: 12px; }
 .rule-form input { width: 72px; padding: 8px 12px; border: var(--border); border-radius: var(--radius-pill); font: inherit; }
 textarea { width: 100%; resize: vertical; background: var(--sage); border: 0; border-radius: var(--radius-sm); padding: 14px; margin: 8px 0 14px; font: inherit; font-size: .9rem; color: var(--forest); }
-.card-forest { background: var(--forest); border-color: var(--forest); color: #d8e6d2; }
-.api code { display: block; font-family: var(--font-mono); font-size: .78rem; margin: 16px 0 12px; color: var(--mint); line-height: 1.6; }
-.api p { font-size: .84rem; margin: 0; }
 
 .toast { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%); background: var(--forest); color: var(--white); padding: 14px 22px; border-radius: var(--radius-pill); font-size: .9rem; z-index: 2000; box-shadow: 0 12px 32px #0625023d; }
 

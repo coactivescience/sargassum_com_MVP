@@ -18,6 +18,18 @@ const WAVE = html`<svg class="wave" viewBox="0 0 32 32" aria-hidden="true"><path
 const LOCK = html`<svg class="lock" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 11V8a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>`;
 const ARROW = html`<span class="arrow" aria-hidden="true">→</span>`;
 
+// Company and contact details, from https://www.coactive.science/
+const COMPANY = {
+  name: "Coactive Science",
+  site: "https://www.coactive.science/",
+  email: "info@coactive.science",
+  phone: "(662) 506-3964",
+  phoneHref: "tel:+16625063964",
+  offices: "Seattle, WA · Washington, DC · Ouray, CO · Reno, NV",
+  youtube: "https://www.youtube.com/@CoactiveScience",
+};
+const mailto = (subject) => `mailto:${COMPANY.email}?subject=${encodeURIComponent(subject)}`;
+
 const sampleBadge = (sample) => sample ? html`<span class="badge badge-sample">Sample data</span>` : "";
 const statusPill = (status) => html`<span class="pill pill-${status.key}"><i></i>${status.label}</span>`;
 const dayChip = (entry) => html`
@@ -41,7 +53,7 @@ function header() {
           <a href="/pricing" data-link>Pricing</a>
         </nav>
         <div class="header-actions">
-          <button class="btn btn-ghost btn-sm" data-todo="Sign in">Sign in</button>
+          <a class="btn btn-ghost btn-sm" href="/signup" data-link>Sign up</a>
           <a class="btn btn-dark btn-sm" href="/#alerts" data-link>Get free alerts</a>
         </div>
       </div>
@@ -59,11 +71,11 @@ function footer() {
         </div>
         <div class="footer-cols">
           <div><h4>Product</h4><a href="/#map" data-link>Live map</a><a href="/destinations" data-link>Destinations</a><a href="/pricing" data-link>Pricing</a></div>
-          <div><h4>For business</h4><a href="/business" data-link>Resort view</a><a href="#" data-todo="API docs">API</a><a href="#" data-todo="Book a demo">Book a demo</a></div>
-          <div><h4>Company</h4><a href="#" data-todo="About Coactive Science">About</a><a href="#" data-todo="Contact">Contact</a><a href="#" data-todo="Privacy">Privacy</a></div>
+          <div><h4>For business</h4><a href="/business" data-link>Resort view</a><a href="${mailto("Sargassum Outlook demo")}">Book a demo</a></div>
+          <div><h4>Company</h4><a href="${COMPANY.site}" target="_blank" rel="noopener">About ${COMPANY.name}</a><a href="mailto:${COMPANY.email}">${COMPANY.email}</a><a href="${COMPANY.phoneHref}">${COMPANY.phone}</a><a href="${COMPANY.youtube}" target="_blank" rel="noopener">YouTube</a></div>
         </div>
         <div class="footer-base">
-          <span>© ${new Date().getFullYear()} Coactive Science · Seattle, WA</span>
+          <span>© ${new Date().getFullYear()} ${COMPANY.name} · ${COMPANY.offices}</span>
           <span>Forecasts are probabilities, not guarantees. Coverage: Mexican Caribbean, Dominican Republic, Puerto Rico, Virgin Islands, Lesser Antilles, Florida and Texas.</span>
         </div>
       </div>
@@ -169,11 +181,7 @@ async function home() {
           <span><i class="swatch-aoi"></i>Satellite-monitored</span>
         </div>
       </div>
-    </section>
-    <div class="container trust">
-      <span class="mono">Built on</span>
-      <span>Copernicus Sentinel-3</span><span>CMEMS ocean currents</span><span>NOAA GFS winds</span><span>Coactive drift model</span>
-    </div>`,
+    </section>`,
     html`
     <section class="container">
       <div class="slab slab-sage">
@@ -238,7 +246,7 @@ async function home() {
       <div>
         <p class="eyebrow">FAQ</p>
         <h2>Questions, answered.</h2>
-        <p class="muted">Something else? <a href="#" data-todo="Contact">Get in touch</a>.</p>
+        <p class="muted">Something else? <a href="mailto:${COMPANY.email}">Get in touch</a>.</p>
       </div>
       <div class="faq">
         ${FAQ.map(([question, answer], i) => html`<details ${i === 0 ? html`open` : ""}><summary>${question}</summary><p>${answer}</p></details>`)}
@@ -253,7 +261,7 @@ async function home() {
         </div>
         <div class="cta-actions">
           <a class="btn btn-dark" href="/business" data-link>See the resort view ${ARROW}</a>
-          <button class="btn btn-ghost" data-todo="Book a demo">Book a demo</button>
+          <a class="btn btn-ghost" href="${mailto("Sargassum Outlook demo")}">Book a demo</a>
         </div>
       </div>
     </section>`,
@@ -346,8 +354,6 @@ async function beach(slug) {
         <div class="beach-map" id="beach-map"></div>
       </div>` : ""}
 
-      <div class="ad-slot"><span class="mono">Advertisement</span><p>Sponsor slot: hotels with clear beaches this week</p></div>
-
       <p class="fine muted">Free shows today and the next 3 days for the whole zone. Forecasts are probabilities.${sample ? " Sample data for the concept." : ""}</p>
     </section>`));
 
@@ -385,7 +391,7 @@ const PLANS = [
     features: ["21-day outlook, beach by beach", "Arrival odds by day", "Unlimited alerts: email, SMS, WhatsApp", "Clear beaches nearby finder", "No ads"] },
   { audience: "Hotels, beach clubs, tour operators", name: "Business", price: "$349", unit: "/ month per property", cta: "See the resort view", ctaClass: "btn-dark", href: "/business",
     features: ["Forecast for your own shoreline", "Crew and barrier planning view", "Staff alerts to WhatsApp or Slack", "Guest-facing \"beach today\" widget", "Two seasons of history for your site"] },
-  { audience: "Cruise lines, utilities, insurers, governments", name: "Enterprise & data", price: "Custom", unit: "annual license", cta: "Talk to us", ctaClass: "btn-ghost",
+  { audience: "Cruise lines, utilities, insurers, governments", name: "Enterprise & data", price: "Custom", unit: "annual license", cta: "Talk to us", ctaClass: "btn-ghost", href: mailto("Sargassum Outlook Enterprise & data"),
     features: ["Any number of areas: ports, intakes, portfolios", "API, webhooks and bulk downloads", "Historical archive and volume estimates", "Trigger feeds for parametric cover", "Sensor placement planning"] },
 ];
 
@@ -426,7 +432,7 @@ function pricing() {
             <p class="price"><strong>${plan.price}</strong> <span>${plan.unit}</span></p>
             <ul>${plan.features.map((f) => html`<li>${f}</li>`)}</ul>
             ${plan.href
-              ? html`<a class="btn ${plan.ctaClass} btn-block" href="${plan.href}" data-link>${plan.cta}</a>`
+              ? html`<a class="btn ${plan.ctaClass} btn-block" href="${plan.href}" ${plan.href.startsWith("/") ? html`data-link` : ""}>${plan.cta}</a>`
               : html`<button class="btn ${plan.ctaClass} btn-block" data-todo="${plan.cta}">${plan.cta}</button>`}
           </div>`)}
       </div>
@@ -451,7 +457,7 @@ function pricing() {
           <p class="eyebrow">Research &amp; NGO license</p>
           <h3>Discounted, not free.</h3>
           <p>Archive and downloads at a reduced rate for non-commercial use, priced per project or grant. Attribution required. Grant-funded programs can budget it as a line item.</p>
-          <a class="btn btn-ghost" href="#" data-todo="Research license enquiry">Ask about a research license ${ARROW}</a>
+          <a class="btn btn-ghost" href="${mailto("Sargassum Outlook research license")}">Ask about a research license ${ARROW}</a>
         </div>
       </div>
     </section>`));
@@ -553,11 +559,6 @@ async function business() {
               : "Good news: no seaweed is expected on our beach this week. Enjoy the water!"}</textarea>
             <button class="btn btn-dark btn-block" data-todo="Send to app and front desk">Send to app and front desk</button>
           </div>
-          <div class="card card-forest api">
-            <span class="tag tag-mint">API</span>
-            <code>GET /v1/sites/{site_id}/forecast?days=21<br>→ date, arrival_prob, volume_m3, confidence</code>
-            <p>Enterprise and data plans. Feeds booking engines, guest apps and ops tools.</p>
-          </div>
         </aside>
       </div>
     </main>`);
@@ -574,6 +575,68 @@ async function business() {
   });
 }
 
+// ------------------------------------------------------------------ sign in
+
+function signIn() {
+  setMeta("Sign in", "Sign in to Sargassum Outlook for your saved beaches, alerts and 21-day outlooks.");
+  mount(app, page(html`
+    <section class="container narrow section signin">
+      <p class="eyebrow">Account</p>
+      <h1>Sign in</h1>
+      <p class="muted">For your saved beaches, alerts and Plus or Business outlooks.</p>
+      <form class="card signin-form" id="signin-form">
+        <label for="signin-email">Email</label>
+        <input id="signin-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+        <label for="signin-password">Password</label>
+        <input id="signin-password" name="password" type="password" autocomplete="current-password" required>
+        <button class="btn btn-dark btn-block" type="submit">Sign in</button>
+      </form>
+      <p class="muted small">New here? <a href="/signup" data-link>Create an account</a>.</p>
+    </section>`));
+
+  document.getElementById("signin-form").addEventListener("submit", (event) => {
+    event.preventDefault();
+    toast("Accounts aren't connected yet in this MVP.");
+  });
+}
+
+// ------------------------------------------------------------------ sign up
+
+const SIGNUP_PLANS = ["Free", "Plus", "Business", "Enterprise & data"];
+
+function signUp() {
+  const params = new URLSearchParams(location.search);
+  const chosen = SIGNUP_PLANS.find((p) => p.toLowerCase() === params.get("plan")) ?? "Free";
+  setMeta("Sign up", "Create a Sargassum Outlook account for beach alerts and 21-day outlooks.");
+  mount(app, page(html`
+    <section class="container narrow section signin">
+      <p class="eyebrow">Account</p>
+      <h1>Sign up</h1>
+      <p class="muted">Get alerts for your beaches, or a forecast for your own shoreline.</p>
+      <form class="card signin-form" id="signup-form">
+        <label for="signup-name">Name</label>
+        <input id="signup-name" name="name" autocomplete="name" required>
+        <label for="signup-email">Email</label>
+        <input id="signup-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+        <label for="signup-plan">Plan</label>
+        <select id="signup-plan" name="plan">${SIGNUP_PLANS.map((p) => html`<option ${p === chosen ? html`selected` : ""}>${p}</option>`)}</select>
+        <label for="signup-org">Company or property <span class="muted">(optional)</span></label>
+        <input id="signup-org" name="org" autocomplete="organization">
+        <button class="btn btn-dark btn-block" type="submit">Sign up</button>
+      </form>
+      <p class="muted small">Already have an account? <a href="/signin" data-link>Sign in</a>. Questions? <a href="mailto:${COMPANY.email}">${COMPANY.email}</a></p>
+    </section>`));
+
+  // No account database yet: hand the request to Coactive by email.
+  document.getElementById("signup-form").addEventListener("submit", (event) => {
+    event.preventDefault();
+    const form = Object.fromEntries(new FormData(event.target));
+    const body = `Name: ${form.name}\nEmail: ${form.email}\nPlan: ${form.plan}\nCompany or property: ${form.org || "-"}`;
+    location.href = `${mailto(`Sargassum Outlook sign-up: ${form.plan}`)}&body=${encodeURIComponent(body)}`;
+    toast("Thanks! Send the email that just opened and we'll set up your account.");
+  });
+}
+
 // ------------------------------------------------------------------ router
 
 function notFound() {
@@ -587,6 +650,8 @@ const ROUTES = [
   [/^\/destinations\/?$/, destinationsPage],
   [/^\/pricing\/?$/, pricing],
   [/^\/business\/?$/, business],
+  [/^\/signin\/?$/, signIn],
+  [/^\/signup\/?$/, signUp],
 ];
 
 async function render() {

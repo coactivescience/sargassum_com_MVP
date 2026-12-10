@@ -15,7 +15,7 @@ npm start       # serve without regenerating
 npm test        # outlook logic + every release validates against the CDS model
 ```
 
-Pages: `/`, `/beach/<slug>`, `/destinations`, `/pricing`, `/business?site=<slug>&rule=70`.
+Pages: `/`, `/beach/<slug>`, `/destinations`, `/pricing`, `/business?site=<slug>&rule=70`, `/signup`, `/signin`.
 
 ## Data
 
@@ -53,5 +53,9 @@ their beach pages as "Satellite-monitored" coverage.
 
 ## Not wired yet
 
-Sign in, Plus checkout, email alerts (saved to localStorage only), demo
-booking, guest-message sending, and the API card are UI only.
+Accounts: there is no database yet, so `/signin` is UI only and `/signup`
+opens an email to info@coactive.science with the details filled in. Also not
+wired:
+Plus checkout, email alerts (saved to localStorage only) and guest-message
+sending. Demo, Enterprise and contact links open an email to
+info@coactive.science.
