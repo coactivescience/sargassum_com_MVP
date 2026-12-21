@@ -1,3 +1,11 @@
 node_modules/
 .wrangler/
 .DS_Store
+
+# drift-model validation runs (raw CMEMS-derived outputs)
+validation-runs/
+validation-runs.log
+validation-quiet.log
+__pycache__/
+s2-cache/
+s2-validate.log

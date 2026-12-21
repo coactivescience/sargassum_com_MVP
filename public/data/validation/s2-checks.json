@@ -1,0 +1,960 @@
+{
+ "method": {
+  "source": "Sentinel-2 L2A (CDS R2 bucket), 20 m",
+  "index": "FAI from B04/B8A/B11",
+  "fai_min": 0.015,
+  "coast_buffer_m": 60.0,
+  "window_days": 3,
+  "min_clear_pct": 20.0,
+  "min_sargassum_km2": 0.25
+ },
+ "aois": {
+  "MX-QR-01": {
+   "water_km2": 379.0
+  },
+  "PR-01": {
+   "water_km2": 843.3
+  },
+  "PR-02": {
+   "water_km2": 698.0
+  }
+ },
+ "results": [
+  {
+   "id": "mx-2025-04-22",
+   "verdict": "seen",
+   "best": {
+    "date": "2025-04-20",
+    "tiles": 1,
+    "clear_water_pct": 81.7,
+    "sargassum_km2": 0.484,
+    "sargassum_pct_of_clear": 0.156,
+    "quicklook": "/data/validation/s2/MX-QR-01/2025-04-20.jpg"
+   },
+   "scenes": [
+    {
+     "date": "2025-04-20",
+     "tiles": 1,
+     "clear_water_pct": 81.7,
+     "sargassum_km2": 0.484,
+     "sargassum_pct_of_clear": 0.156,
+     "quicklook": "/data/validation/s2/MX-QR-01/2025-04-20.jpg"
+    },
+    {
+     "date": "2025-04-25",
+     "tiles": 1,
+     "clear_water_pct": 86.6,
+     "sargassum_km2": 0.125,
+     "sargassum_pct_of_clear": 0.038,
+     "quicklook": "/data/validation/s2/MX-QR-01/2025-04-25.jpg"
+    }
+   ]
+  },
+  {
+   "id": "mx-2025-05-26",
+   "verdict": "seen",
+   "best": {
+    "date": "2025-05-25",
+    "tiles": 1,
+    "clear_water_pct": 95.8,
+    "sargassum_km2": 0.378,
+    "sargassum_pct_of_clear": 0.104,
+    "quicklook": "/data/validation/s2/MX-QR-01/2025-05-25.jpg"
+   },
+   "scenes": [
+    {
+     "date": "2025-05-25",
+     "tiles": 1,
+     "clear_water_pct": 95.8,
+     "sargassum_km2": 0.378,
+     "sargassum_pct_of_clear": 0.104,
+     "quicklook": "/data/validation/s2/MX-QR-01/2025-05-25.jpg"
+    }
+   ]
+  },
+  {
+   "id": "mx-2025-06-29",
+   "verdict": "seen",
+   "best": {
+    "date": "2025-07-01",
+    "tiles": 1,
+    "clear_water_pct": 92.6,
+    "sargassum_km2": 0.308,
+    "sargassum_pct_of_clear": 0.088,
+    "quicklook": "/data/validation/s2/MX-QR-01/2025-07-01.jpg"
+   },
+   "scenes": [
+    {
+     "date": "2025-06-29",
+     "tiles": 1,
+     "clear_water_pct": 41.3,
+     "sargassum_km2": 0.264,
+     "sargassum_pct_of_clear": 0.168,
+     "quicklook": "/data/validation/s2/MX-QR-01/2025-06-29.jpg"
+    },
+    {
+     "date": "2025-07-01",
+     "tiles": 1,
+     "clear_water_pct": 92.6,
+     "sargassum_km2": 0.308,
+     "sargassum_pct_of_clear": 0.088,
+     "quicklook": "/data/validation/s2/MX-QR-01/2025-07-01.jpg"
+    }
+   ]
+  },
+  {
+   "id": "mx-2025-07-14",
+   "verdict": "seen",
+   "best": {
+    "date": "2025-07-14",
+    "tiles": 1,
+    "clear_water_pct": 80.6,
+    "sargassum_km2": 0.474,
+    "sargassum_pct_of_clear": 0.155,
+    "quicklook": "/data/validation/s2/MX-QR-01/2025-07-14.jpg"
+   },
+   "scenes": [
+    {
+     "date": "2025-07-14",
+     "tiles": 1,
+     "clear_water_pct": 80.6,
+     "sargassum_km2": 0.474,
+     "sargassum_pct_of_clear": 0.155,
+     "quicklook": "/data/validation/s2/MX-QR-01/2025-07-14.jpg"
+    }
+   ]
+  },
+  {
+   "id": "mx-2025-11-01",
+   "verdict": "not_seen",
+   "best": {
+    "date": "2025-11-01",
+    "tiles": 1,
+    "clear_water_pct": 75.0,
+    "sargassum_km2": 0.11,
+    "sargassum_pct_of_clear": 0.039,
+    "quicklook": "/data/validation/s2/MX-QR-01/2025-11-01.jpg"
+   },
+   "scenes": [
+    {
+     "date": "2025-10-29",
+     "tiles": 1,
+     "clear_water_pct": 98.7,
+     "sargassum_km2": 0.072,
+     "sargassum_pct_of_clear": 0.019,
+     "quicklook": "/data/validation/s2/MX-QR-01/2025-10-29.jpg"
+    },
+    {
+     "date": "2025-11-01",
+     "tiles": 1,
+     "clear_water_pct": 75.0,
+     "sargassum_km2": 0.11,
+     "sargassum_pct_of_clear": 0.039,
+     "quicklook": "/data/validation/s2/MX-QR-01/2025-11-01.jpg"
+    },
+    {
+     "date": "2025-11-06",
+     "tiles": 1,
+     "clear_water_pct": 0.2,
+     "sargassum_km2": 0.542,
+     "sargassum_pct_of_clear": 60.446,
+     "quicklook": "/data/validation/s2/MX-QR-01/2025-11-06.jpg"
+    }
+   ]
+  },
+  {
+   "id": "mx-2026-01-12",
+   "verdict": "seen",
+   "best": {
+    "date": "2026-01-15",
+    "tiles": 1,
+    "clear_water_pct": 73.6,
+    "sargassum_km2": 2.266,
+    "sargassum_pct_of_clear": 0.812,
+    "quicklook": "/data/validation/s2/MX-QR-01/2026-01-15.jpg"
+   },
+   "scenes": [
+    {
+     "date": "2026-01-10",
+     "tiles": 1,
+     "clear_water_pct": 76.3,
+     "sargassum_km2": 0.068,
+     "sargassum_pct_of_clear": 0.023,
+     "quicklook": "/data/validation/s2/MX-QR-01/2026-01-10.jpg"
+    },
+    {
+     "date": "2026-01-15",
+     "tiles": 1,
+     "clear_water_pct": 73.6,
+     "sargassum_km2": 2.266,
+     "sargassum_pct_of_clear": 0.812,
+     "quicklook": "/data/validation/s2/MX-QR-01/2026-01-15.jpg"
+    }
+   ]
+  },
+  {
+   "id": "mx-2026-05-13",
+   "verdict": "not_seen",
+   "best": {
+    "date": "2026-05-10",
+    "tiles": 1,
+    "clear_water_pct": 95.0,
+    "sargassum_km2": 0.121,
+    "sargassum_pct_of_clear": 0.034,
+    "quicklook": "/data/validation/s2/MX-QR-01/2026-05-10.jpg"
+   },
+   "scenes": [
+    {
+     "date": "2026-05-10",
+     "tiles": 1,
+     "clear_water_pct": 95.0,
+     "sargassum_km2": 0.121,
+     "sargassum_pct_of_clear": 0.034,
+     "quicklook": "/data/validation/s2/MX-QR-01/2026-05-10.jpg"
+    }
+   ]
+  },
+  {
+   "id": "mx-2026-05-18",
+   "verdict": "seen",
+   "best": {
+    "date": "2026-05-20",
+    "tiles": 1,
+    "clear_water_pct": 54.6,
+    "sargassum_km2": 0.777,
+    "sargassum_pct_of_clear": 0.376,
+    "quicklook": "/data/validation/s2/MX-QR-01/2026-05-20.jpg"
+   },
+   "scenes": [
+    {
+     "date": "2026-05-20",
+     "tiles": 1,
+     "clear_water_pct": 54.6,
+     "sargassum_km2": 0.777,
+     "sargassum_pct_of_clear": 0.376,
+     "quicklook": "/data/validation/s2/MX-QR-01/2026-05-20.jpg"
+    }
+   ]
+  },
+  {
+   "id": "mx-2026-05-26",
+   "verdict": "too_cloudy",
+   "best": {
+    "date": "2026-05-27",
+    "tiles": 1,
+    "clear_water_pct": 0.0,
+    "sargassum_km2": 0.0,
+    "sargassum_pct_of_clear": 0.0,
+    "quicklook": "/data/validation/s2/MX-QR-01/2026-05-27.jpg"
+   },
+   "scenes": [
+    {
+     "date": "2026-05-27",
+     "tiles": 1,
+     "clear_water_pct": 0.0,
+     "sargassum_km2": 0.0,
+     "sargassum_pct_of_clear": 0.0,
+     "quicklook": "/data/validation/s2/MX-QR-01/2026-05-27.jpg"
+    }
+   ]
+  },
+  {
+   "id": "mx-2026-06-12",
+   "verdict": "seen",
+   "best": {
+    "date": "2026-06-16",
+    "tiles": 1,
+    "clear_water_pct": 65.2,
+    "sargassum_km2": 0.63,
+    "sargassum_pct_of_clear": 0.255,
+    "quicklook": "/data/validation/s2/MX-QR-01/2026-06-16.jpg"
+   },
+   "scenes": [
+    {
+     "date": "2026-06-09",
+     "tiles": 1,
+     "clear_water_pct": 75.0,
+     "sargassum_km2": 0.411,
+     "sargassum_pct_of_clear": 0.145,
+     "quicklook": "/data/validation/s2/MX-QR-01/2026-06-09.jpg"
+    },
+    {
+     "date": "2026-06-16",
+     "tiles": 1,
+     "clear_water_pct": 65.2,
+     "sargassum_km2": 0.63,
+     "sargassum_pct_of_clear": 0.255,
+     "quicklook": "/data/validation/s2/MX-QR-01/2026-06-16.jpg"
+    }
+   ]
+  },
+  {
+   "id": "mx-2026-07-29",
+   "verdict": "seen",
+   "best": {
+    "date": "2026-07-29",
+    "tiles": 1,
+    "clear_water_pct": 99.7,
+    "sargassum_km2": 0.564,
+    "sargassum_pct_of_clear": 0.149,
+    "quicklook": "/data/validation/s2/MX-QR-01/2026-07-29.jpg"
+   },
+   "scenes": [
+    {
+     "date": "2026-07-29",
+     "tiles": 1,
+     "clear_water_pct": 99.7,
+     "sargassum_km2": 0.564,
+     "sargassum_pct_of_clear": 0.149,
+     "quicklook": "/data/validation/s2/MX-QR-01/2026-07-29.jpg"
+    }
+   ]
+  },
+  {
+   "id": "pr1-2025-04-05",
+   "verdict": "seen",
+   "best": {
+    "date": "2025-04-06",
+    "tiles": 3,
+    "clear_water_pct": 82.5,
+    "sargassum_km2": 2.271,
+    "sargassum_pct_of_clear": 0.326,
+    "quicklook": "/data/validation/s2/PR-01/2025-04-06.jpg"
+   },
+   "scenes": [
+    {
+     "date": "2025-04-06",
+     "tiles": 3,
+     "clear_water_pct": 82.5,
+     "sargassum_km2": 2.271,
+     "sargassum_pct_of_clear": 0.326,
+     "quicklook": "/data/validation/s2/PR-01/2025-04-06.jpg"
+    },
+    {
+     "date": "2025-04-11",
+     "tiles": 3,
+     "clear_water_pct": 69.9,
+     "sargassum_km2": 1.384,
+     "sargassum_pct_of_clear": 0.235,
+     "quicklook": "/data/validation/s2/PR-01/2025-04-11.jpg"
+    }
+   ]
+  },
+  {
+   "id": "pr1-2025-05-10",
+   "verdict": "seen",
+   "best": {
+    "date": "2025-05-08",
+    "tiles": 3,
+    "clear_water_pct": 99.8,
+    "sargassum_km2": 3.436,
+    "sargassum_pct_of_clear": 0.408,
+    "quicklook": "/data/validation/s2/PR-01/2025-05-08.jpg"
+   },
+   "scenes": [
+    {
+     "date": "2025-05-08",
+     "tiles": 3,
+     "clear_water_pct": 99.8,
+     "sargassum_km2": 3.436,
+     "sargassum_pct_of_clear": 0.408,
+     "quicklook": "/data/validation/s2/PR-01/2025-05-08.jpg"
+    },
+    {
+     "date": "2025-05-11",
+     "tiles": 3,
+     "clear_water_pct": 99.6,
+     "sargassum_km2": 2.016,
+     "sargassum_pct_of_clear": 0.24,
+     "quicklook": "/data/validation/s2/PR-01/2025-05-11.jpg"
+    },
+    {
+     "date": "2025-05-16",
+     "tiles": 3,
+     "clear_water_pct": 0.1,
+     "sargassum_km2": 0.023,
+     "sargassum_pct_of_clear": 2.368,
+     "quicklook": "/data/validation/s2/PR-01/2025-05-16.jpg"
+    }
+   ]
+  },
+  {
+   "id": "pr1-2025-05-31",
+   "verdict": "seen",
+   "best": {
+    "date": "2025-05-31",
+    "tiles": 3,
+    "clear_water_pct": 83.4,
+    "sargassum_km2": 10.222,
+    "sargassum_pct_of_clear": 1.454,
+    "quicklook": "/data/validation/s2/PR-01/2025-05-31.jpg"
+   },
+   "scenes": [
+    {
+     "date": "2025-05-28",
+     "tiles": 3,
+     "clear_water_pct": 0.0,
+     "sargassum_km2": 0.0,
+     "sargassum_pct_of_clear": 0.0,
+     "quicklook": "/data/validation/s2/PR-01/2025-05-28.jpg"
+    },
+    {
+     "date": "2025-05-31",
+     "tiles": 3,
+     "clear_water_pct": 83.4,
+     "sargassum_km2": 10.222,
+     "sargassum_pct_of_clear": 1.454,
+     "quicklook": "/data/validation/s2/PR-01/2025-05-31.jpg"
+    },
+    {
+     "date": "2025-06-05",
+     "tiles": 3,
+     "clear_water_pct": 99.2,
+     "sargassum_km2": 3.022,
+     "sargassum_pct_of_clear": 0.361,
+     "quicklook": "/data/validation/s2/PR-01/2025-06-05.jpg"
+    }
+   ]
+  },
+  {
+   "id": "pr1-2025-06-28",
+   "verdict": "seen",
+   "best": {
+    "date": "2025-07-20",
+    "tiles": 3,
+    "clear_water_pct": 89.2,
+    "sargassum_km2": 7.948,
+    "sargassum_pct_of_clear": 1.057,
+    "quicklook": "/data/validation/s2/PR-01/2025-07-20.jpg"
+   },
+   "scenes": [
+    {
+     "date": "2025-06-25",
+     "tiles": 3,
+     "clear_water_pct": 21.8,
+     "sargassum_km2": 1.611,
+     "sargassum_pct_of_clear": 0.877,
+     "quicklook": "/data/validation/s2/PR-01/2025-06-25.jpg"
+    },
+    {
+     "date": "2025-06-30",
+     "tiles": 3,
+     "clear_water_pct": 67.2,
+     "sargassum_km2": 2.733,
+     "sargassum_pct_of_clear": 0.482,
+     "quicklook": "/data/validation/s2/PR-01/2025-06-30.jpg"
+    },
+    {
+     "date": "2025-07-05",
+     "tiles": 3,
+     "clear_water_pct": 20.9,
+     "sargassum_km2": 4.972,
+     "sargassum_pct_of_clear": 2.815,
+     "quicklook": "/data/validation/s2/PR-01/2025-07-05.jpg"
+    },
+    {
+     "date": "2025-07-07",
+     "tiles": 3,
+     "clear_water_pct": 96.5,
+     "sargassum_km2": 5.002,
+     "sargassum_pct_of_clear": 0.615,
+     "quicklook": "/data/validation/s2/PR-01/2025-07-07.jpg"
+    },
+    {
+     "date": "2025-07-10",
+     "tiles": 3,
+     "clear_water_pct": 11.3,
+     "sargassum_km2": 1.055,
+     "sargassum_pct_of_clear": 1.106,
+     "quicklook": "/data/validation/s2/PR-01/2025-07-10.jpg"
+    },
+    {
+     "date": "2025-07-15",
+     "tiles": 3,
+     "clear_water_pct": 15.4,
+     "sargassum_km2": 1.191,
+     "sargassum_pct_of_clear": 0.918,
+     "quicklook": "/data/validation/s2/PR-01/2025-07-15.jpg"
+    },
+    {
+     "date": "2025-07-20",
+     "tiles": 3,
+     "clear_water_pct": 89.2,
+     "sargassum_km2": 7.948,
+     "sargassum_pct_of_clear": 1.057,
+     "quicklook": "/data/validation/s2/PR-01/2025-07-20.jpg"
+    }
+   ]
+  },
+  {
+   "id": "pr1-2025-08-27",
+   "verdict": "seen",
+   "best": {
+    "date": "2025-09-05",
+    "tiles": 3,
+    "clear_water_pct": 96.9,
+    "sargassum_km2": 4.099,
+    "sargassum_pct_of_clear": 0.501,
+    "quicklook": "/data/validation/s2/PR-01/2025-09-05.jpg"
+   },
+   "scenes": [
+    {
+     "date": "2025-08-24",
+     "tiles": 3,
+     "clear_water_pct": 33.2,
+     "sargassum_km2": 1.115,
+     "sargassum_pct_of_clear": 0.398,
+     "quicklook": "/data/validation/s2/PR-01/2025-08-24.jpg"
+    },
+    {
+     "date": "2025-08-29",
+     "tiles": 3,
+     "clear_water_pct": 98.4,
+     "sargassum_km2": 2.937,
+     "sargassum_pct_of_clear": 0.354,
+     "quicklook": "/data/validation/s2/PR-01/2025-08-29.jpg"
+    },
+    {
+     "date": "2025-09-03",
+     "tiles": 3,
+     "clear_water_pct": 87.4,
+     "sargassum_km2": 3.598,
+     "sargassum_pct_of_clear": 0.488,
+     "quicklook": "/data/validation/s2/PR-01/2025-09-03.jpg"
+    },
+    {
+     "date": "2025-09-05",
+     "tiles": 3,
+     "clear_water_pct": 96.9,
+     "sargassum_km2": 4.099,
+     "sargassum_pct_of_clear": 0.501,
+     "quicklook": "/data/validation/s2/PR-01/2025-09-05.jpg"
+    }
+   ]
+  },
+  {
+   "id": "pr1-2026-04-23",
+   "verdict": "seen",
+   "best": {
+    "date": "2026-04-21",
+    "tiles": 3,
+    "clear_water_pct": 99.8,
+    "sargassum_km2": 1.069,
+    "sargassum_pct_of_clear": 0.127,
+    "quicklook": "/data/validation/s2/PR-01/2026-04-21.jpg"
+   },
+   "scenes": [
+    {
+     "date": "2026-04-21",
+     "tiles": 3,
+     "clear_water_pct": 99.8,
+     "sargassum_km2": 1.069,
+     "sargassum_pct_of_clear": 0.127,
+     "quicklook": "/data/validation/s2/PR-01/2026-04-21.jpg"
+    },
+    {
+     "date": "2026-04-26",
+     "tiles": 3,
+     "clear_water_pct": 19.1,
+     "sargassum_km2": 1.148,
+     "sargassum_pct_of_clear": 0.714,
+     "quicklook": "/data/validation/s2/PR-01/2026-04-26.jpg"
+    },
+    {
+     "date": "2026-05-01",
+     "tiles": 3,
+     "clear_water_pct": 13.1,
+     "sargassum_km2": 1.199,
+     "sargassum_pct_of_clear": 1.083,
+     "quicklook": "/data/validation/s2/PR-01/2026-05-01.jpg"
+    }
+   ]
+  },
+  {
+   "id": "pr1-2026-05-14",
+   "verdict": "seen",
+   "best": {
+    "date": "2026-05-16",
+    "tiles": 3,
+    "clear_water_pct": 84.9,
+    "sargassum_km2": 3.354,
+    "sargassum_pct_of_clear": 0.468,
+    "quicklook": "/data/validation/s2/PR-01/2026-05-16.jpg"
+   },
+   "scenes": [
+    {
+     "date": "2026-05-11",
+     "tiles": 3,
+     "clear_water_pct": 98.3,
+     "sargassum_km2": 2.193,
+     "sargassum_pct_of_clear": 0.264,
+     "quicklook": "/data/validation/s2/PR-01/2026-05-11.jpg"
+    },
+    {
+     "date": "2026-05-16",
+     "tiles": 3,
+     "clear_water_pct": 84.9,
+     "sargassum_km2": 3.354,
+     "sargassum_pct_of_clear": 0.468,
+     "quicklook": "/data/validation/s2/PR-01/2026-05-16.jpg"
+    }
+   ]
+  },
+  {
+   "id": "pr1-2026-05-31",
+   "verdict": "seen",
+   "best": {
+    "date": "2026-05-31",
+    "tiles": 3,
+    "clear_water_pct": 91.4,
+    "sargassum_km2": 3.124,
+    "sargassum_pct_of_clear": 0.405,
+    "quicklook": "/data/validation/s2/PR-01/2026-05-31.jpg"
+   },
+   "scenes": [
+    {
+     "date": "2026-05-31",
+     "tiles": 3,
+     "clear_water_pct": 91.4,
+     "sargassum_km2": 3.124,
+     "sargassum_pct_of_clear": 0.405,
+     "quicklook": "/data/validation/s2/PR-01/2026-05-31.jpg"
+    }
+   ]
+  },
+  {
+   "id": "pr1-2026-06-02",
+   "verdict": "seen",
+   "best": {
+    "date": "2026-06-10",
+    "tiles": 3,
+    "clear_water_pct": 87.0,
+    "sargassum_km2": 4.315,
+    "sargassum_pct_of_clear": 0.588,
+    "quicklook": "/data/validation/s2/PR-01/2026-06-10.jpg"
+   },
+   "scenes": [
+    {
+     "date": "2026-05-31",
+     "tiles": 3,
+     "clear_water_pct": 91.4,
+     "sargassum_km2": 3.124,
+     "sargassum_pct_of_clear": 0.405,
+     "quicklook": "/data/validation/s2/PR-01/2026-05-31.jpg"
+    },
+    {
+     "date": "2026-06-05",
+     "tiles": 3,
+     "clear_water_pct": 49.0,
+     "sargassum_km2": 1.897,
+     "sargassum_pct_of_clear": 0.459,
+     "quicklook": "/data/validation/s2/PR-01/2026-06-05.jpg"
+    },
+    {
+     "date": "2026-06-10",
+     "tiles": 3,
+     "clear_water_pct": 87.0,
+     "sargassum_km2": 4.315,
+     "sargassum_pct_of_clear": 0.588,
+     "quicklook": "/data/validation/s2/PR-01/2026-06-10.jpg"
+    },
+    {
+     "date": "2026-06-12",
+     "tiles": 3,
+     "clear_water_pct": 22.2,
+     "sargassum_km2": 0.046,
+     "sargassum_pct_of_clear": 0.024,
+     "quicklook": "/data/validation/s2/PR-01/2026-06-12.jpg"
+    },
+    {
+     "date": "2026-06-15",
+     "tiles": 3,
+     "clear_water_pct": 64.9,
+     "sargassum_km2": 2.095,
+     "sargassum_pct_of_clear": 0.383,
+     "quicklook": "/data/validation/s2/PR-01/2026-06-15.jpg"
+    },
+    {
+     "date": "2026-06-20",
+     "tiles": 3,
+     "clear_water_pct": 99.8,
+     "sargassum_km2": 2.609,
+     "sargassum_pct_of_clear": 0.31,
+     "quicklook": "/data/validation/s2/PR-01/2026-06-20.jpg"
+    },
+    {
+     "date": "2026-06-25",
+     "tiles": 3,
+     "clear_water_pct": 0.0,
+     "sargassum_km2": 0.0,
+     "sargassum_pct_of_clear": 0.0,
+     "quicklook": "/data/validation/s2/PR-01/2026-06-25.jpg"
+    }
+   ]
+  },
+  {
+   "id": "pr1-2026-07-22",
+   "verdict": "seen",
+   "best": {
+    "date": "2026-07-25",
+    "tiles": 3,
+    "clear_water_pct": 98.6,
+    "sargassum_km2": 6.811,
+    "sargassum_pct_of_clear": 0.819,
+    "quicklook": "/data/validation/s2/PR-01/2026-07-25.jpg"
+   },
+   "scenes": [
+    {
+     "date": "2026-07-20",
+     "tiles": 3,
+     "clear_water_pct": 97.8,
+     "sargassum_km2": 5.099,
+     "sargassum_pct_of_clear": 0.618,
+     "quicklook": "/data/validation/s2/PR-01/2026-07-20.jpg"
+    },
+    {
+     "date": "2026-07-22",
+     "tiles": 3,
+     "clear_water_pct": 0.0,
+     "sargassum_km2": 0.0,
+     "sargassum_pct_of_clear": 0.0,
+     "quicklook": "/data/validation/s2/PR-01/2026-07-22.jpg"
+    },
+    {
+     "date": "2026-07-25",
+     "tiles": 3,
+     "clear_water_pct": 98.6,
+     "sargassum_km2": 6.811,
+     "sargassum_pct_of_clear": 0.819,
+     "quicklook": "/data/validation/s2/PR-01/2026-07-25.jpg"
+    },
+    {
+     "date": "2026-07-30",
+     "tiles": 3,
+     "clear_water_pct": 98.5,
+     "sargassum_km2": 3.219,
+     "sargassum_pct_of_clear": 0.388,
+     "quicklook": "/data/validation/s2/PR-01/2026-07-30.jpg"
+    }
+   ]
+  },
+  {
+   "id": "pr1-2026-08-13",
+   "verdict": "seen",
+   "best": {
+    "date": "2026-08-19",
+    "tiles": 3,
+    "clear_water_pct": 38.3,
+    "sargassum_km2": 4.713,
+    "sargassum_pct_of_clear": 1.46,
+    "quicklook": "/data/validation/s2/PR-01/2026-08-19.jpg"
+   },
+   "scenes": [
+    {
+     "date": "2026-08-11",
+     "tiles": 3,
+     "clear_water_pct": 78.1,
+     "sargassum_km2": 2.014,
+     "sargassum_pct_of_clear": 0.306,
+     "quicklook": "/data/validation/s2/PR-01/2026-08-11.jpg"
+    },
+    {
+     "date": "2026-08-14",
+     "tiles": 3,
+     "clear_water_pct": 97.4,
+     "sargassum_km2": 1.653,
+     "sargassum_pct_of_clear": 0.201,
+     "quicklook": "/data/validation/s2/PR-01/2026-08-14.jpg"
+    },
+    {
+     "date": "2026-08-19",
+     "tiles": 3,
+     "clear_water_pct": 38.3,
+     "sargassum_km2": 4.713,
+     "sargassum_pct_of_clear": 1.46,
+     "quicklook": "/data/validation/s2/PR-01/2026-08-19.jpg"
+    },
+    {
+     "date": "2026-08-24",
+     "tiles": 3,
+     "clear_water_pct": 92.9,
+     "sargassum_km2": 1.445,
+     "sargassum_pct_of_clear": 0.185,
+     "quicklook": "/data/validation/s2/PR-01/2026-08-24.jpg"
+    },
+    {
+     "date": "2026-08-29",
+     "tiles": 3,
+     "clear_water_pct": 59.6,
+     "sargassum_km2": 2.021,
+     "sargassum_pct_of_clear": 0.402,
+     "quicklook": "/data/validation/s2/PR-01/2026-08-29.jpg"
+    },
+    {
+     "date": "2026-08-31",
+     "tiles": 3,
+     "clear_water_pct": 76.9,
+     "sargassum_km2": 2.561,
+     "sargassum_pct_of_clear": 0.395,
+     "quicklook": "/data/validation/s2/PR-01/2026-08-31.jpg"
+    },
+    {
+     "date": "2026-09-03",
+     "tiles": 3,
+     "clear_water_pct": 99.5,
+     "sargassum_km2": 3.185,
+     "sargassum_pct_of_clear": 0.379,
+     "quicklook": "/data/validation/s2/PR-01/2026-09-03.jpg"
+    }
+   ]
+  },
+  {
+   "id": "pr2-2026-04-28",
+   "verdict": "too_cloudy",
+   "best": {
+    "date": "2026-04-26",
+    "tiles": 1,
+    "clear_water_pct": 6.5,
+    "sargassum_km2": 0.556,
+    "sargassum_pct_of_clear": 1.22,
+    "quicklook": "/data/validation/s2/PR-02/2026-04-26.jpg"
+   },
+   "scenes": [
+    {
+     "date": "2026-04-26",
+     "tiles": 1,
+     "clear_water_pct": 6.5,
+     "sargassum_km2": 0.556,
+     "sargassum_pct_of_clear": 1.22,
+     "quicklook": "/data/validation/s2/PR-02/2026-04-26.jpg"
+    },
+    {
+     "date": "2026-05-01",
+     "tiles": 1,
+     "clear_water_pct": 0.6,
+     "sargassum_km2": 0.17,
+     "sargassum_pct_of_clear": 4.243,
+     "quicklook": "/data/validation/s2/PR-02/2026-05-01.jpg"
+    }
+   ]
+  },
+  {
+   "id": "pr2-2026-05-31",
+   "verdict": "seen",
+   "best": {
+    "date": "2026-05-31",
+    "tiles": 1,
+    "clear_water_pct": 92.7,
+    "sargassum_km2": 4.298,
+    "sargassum_pct_of_clear": 0.664,
+    "quicklook": "/data/validation/s2/PR-02/2026-05-31.jpg"
+   },
+   "scenes": [
+    {
+     "date": "2026-05-31",
+     "tiles": 1,
+     "clear_water_pct": 92.7,
+     "sargassum_km2": 4.298,
+     "sargassum_pct_of_clear": 0.664,
+     "quicklook": "/data/validation/s2/PR-02/2026-05-31.jpg"
+    }
+   ]
+  },
+  {
+   "id": "mx-quiet-2025-08-22",
+   "verdict": "not_seen",
+   "best": {
+    "date": "2025-08-23",
+    "tiles": 1,
+    "clear_water_pct": 99.9,
+    "sargassum_km2": 0.151,
+    "sargassum_pct_of_clear": 0.04,
+    "quicklook": "/data/validation/s2/MX-QR-01/2025-08-23.jpg"
+   },
+   "scenes": [
+    {
+     "date": "2025-08-23",
+     "tiles": 1,
+     "clear_water_pct": 99.9,
+     "sargassum_km2": 0.151,
+     "sargassum_pct_of_clear": 0.04,
+     "quicklook": "/data/validation/s2/MX-QR-01/2025-08-23.jpg"
+    }
+   ]
+  },
+  {
+   "id": "mx-quiet-2026-06-29",
+   "verdict": "seen",
+   "best": {
+    "date": "2026-06-29",
+    "tiles": 1,
+    "clear_water_pct": 82.9,
+    "sargassum_km2": 0.84,
+    "sargassum_pct_of_clear": 0.267,
+    "quicklook": "/data/validation/s2/MX-QR-01/2026-06-29.jpg"
+   },
+   "scenes": [
+    {
+     "date": "2026-06-29",
+     "tiles": 1,
+     "clear_water_pct": 82.9,
+     "sargassum_km2": 0.84,
+     "sargassum_pct_of_clear": 0.267,
+     "quicklook": "/data/validation/s2/MX-QR-01/2026-06-29.jpg"
+    }
+   ]
+  },
+  {
+   "id": "pr1-quiet-2025-12-15",
+   "verdict": "seen",
+   "best": {
+    "date": "2025-12-12",
+    "tiles": 3,
+    "clear_water_pct": 91.7,
+    "sargassum_km2": 1.578,
+    "sargassum_pct_of_clear": 0.204,
+    "quicklook": "/data/validation/s2/PR-01/2025-12-12.jpg"
+   },
+   "scenes": [
+    {
+     "date": "2025-12-12",
+     "tiles": 3,
+     "clear_water_pct": 91.7,
+     "sargassum_km2": 1.578,
+     "sargassum_pct_of_clear": 0.204,
+     "quicklook": "/data/validation/s2/PR-01/2025-12-12.jpg"
+    },
+    {
+     "date": "2025-12-17",
+     "tiles": 3,
+     "clear_water_pct": 95.5,
+     "sargassum_km2": 0.644,
+     "sargassum_pct_of_clear": 0.08,
+     "quicklook": "/data/validation/s2/PR-01/2025-12-17.jpg"
+    }
+   ]
+  },
+  {
+   "id": "pr1-quiet-2026-02-16",
+   "verdict": "too_cloudy",
+   "best": {
+    "date": "2026-02-15",
+    "tiles": 3,
+    "clear_water_pct": 1.9,
+    "sargassum_km2": 0.116,
+    "sargassum_pct_of_clear": 0.712,
+    "quicklook": "/data/validation/s2/PR-01/2026-02-15.jpg"
+   },
+   "scenes": [
+    {
+     "date": "2026-02-15",
+     "tiles": 3,
+     "clear_water_pct": 1.9,
+     "sargassum_km2": 0.116,
+     "sargassum_pct_of_clear": 0.712,
+     "quicklook": "/data/validation/s2/PR-01/2026-02-15.jpg"
+    }
+   ]
+  }
+ ]
+}

@@ -58,3 +58,47 @@ export function drawBeachMap(element, { destination, outlook, release }) {
   drawDestination(map, destination, outlook);
   return map;
 }
+
+// Alert map: the model's own outputs for one day. Layers are added by plan, so each
+// package sees what it pays for: radius and site for everyone, drift from Plus,
+// landing points and barrier (interception) points from Business.
+export function drawAlertMap(element, { destination, aoi, record, radiusKm, layers }) {
+  const L = window.L;
+  const map = baseMap(element, { dragging: true, zoomControl: true });
+  const bounds = L.latLngBounds([[destination.lat, destination.lon]]);
+  if (aoi) bounds.extend(L.geoJSON(aoi).getBounds());
+  // Frame everything this plan can see: the radius, and the landing and barrier points.
+  if (radiusKm) bounds.extend(L.latLng(destination.lat, destination.lon).toBounds(radiusKm * 2000));
+  if (layers.landing) {
+    for (const p of [...(record.cleanup?.beach_sites ?? []), ...(record.cleanup?.interception_points ?? [])]) bounds.extend([p.lat, p.lon]);
+  }
+  map.fitBounds(bounds.pad(0.1));
+  if (aoi) L.geoJSON(aoi, { style: { color: COLORS.outline, weight: 1.5, fillColor: COLORS.aoi, fillOpacity: 0.35, dashArray: "6 4" } }).addTo(map);
+  if (radiusKm) {
+    L.circle([destination.lat, destination.lon], { radius: radiusKm * 1000, color: COLORS.heavy, weight: 2, fillColor: COLORS.heavy, fillOpacity: 0.08 })
+      .bindTooltip(`Arrival radius: ${radiusKm} km from ${destination.name}`).addTo(map);
+  }
+  if (layers.drift) {
+    for (const spot of record.hotspots) {
+      L.circleMarker([spot.lat, spot.lon], { radius: Math.max(2, Math.min(8, Math.sqrt(spot.area_km2))), stroke: false, fillColor: COLORS.spot, fillOpacity: 0.7 })
+        .bindTooltip(`Detected patch ${spot.id}: ${spot.area_km2} km², ${spot.aoi_arrival_prob}% reaches the site`).addTo(map);
+    }
+    for (const path of record.forecast.sample_trajectories ?? []) {
+      L.polyline(path.path.map((p) => [p.lat, p.lon]), { color: COLORS.outline, weight: 2, opacity: 0.55, dashArray: "4 5" })
+        .bindTooltip(`Drift of ${path.hotspot_id}: ${path.aoi_arrival_prob}% reaches the site`).addTo(map);
+    }
+  }
+  if (layers.landing) {
+    for (const site of record.cleanup?.beach_sites ?? []) {
+      L.circleMarker([site.lat, site.lon], { radius: 6, color: COLORS.outline, weight: 1.5, fillColor: COLORS.heavy, fillOpacity: 0.9 })
+        .bindTooltip(`Landing point #${site.rank}: ${site.arrival_date}, ${site.expected_wet_tonnes[0]}–${site.expected_wet_tonnes[1]} t`).addTo(map);
+    }
+    for (const point of record.cleanup?.interception_points ?? []) {
+      L.circleMarker([point.lat, point.lon], { radius: 6, color: COLORS.outline, weight: 1.5, fillColor: COLORS.clear, fillOpacity: 0.95 })
+        .bindTooltip(`Barrier point #${point.rank}: ${point.share_of_arrivals_pct}% of arrivals pass here, ${point.hours_before_arrival} h before landing`).addTo(map);
+    }
+  }
+  L.circleMarker([destination.lat, destination.lon], { radius: 7, color: COLORS.outline, weight: 2, fillColor: COLORS.aoi, fillOpacity: 1 })
+    .bindTooltip(destination.name).addTo(map);
+  return map;
+}

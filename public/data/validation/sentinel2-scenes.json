@@ -1,0 +1,4977 @@
+{
+ "source": "CDS acquired Sentinel-2 L2A products (S3 inventory)",
+ "aois": {
+  "MX-QR-01": [
+   {
+    "date": "2024-12-11",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C",
+     "S2A"
+    ]
+   },
+   {
+    "date": "2024-12-16",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2024-12-21",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2024-12-26",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2024-12-31",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-01-05",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-01-10",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-01-15",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-01-20",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-01-25",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-01-30",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-02-04",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-02-09",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-02-14",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-02-19",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-02-24",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-03-01",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-03-06",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-03-11",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-03-16",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-03-21",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-03-23",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-03-26",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-03-31",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-04-05",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-04-10",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-04-12",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-04-15",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-04-20",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-04-25",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-04-30",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-05-02",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-05-05",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-05-10",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-05-15",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-05-20",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-05-22",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-05-25",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-05-30",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-06-04",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-06-09",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-06-11",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-06-14",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-06-19",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-06-24",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-06-29",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-07-01",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-07-04",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-07-09",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-07-14",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-07-19",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-07-21",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-07-24",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-07-29",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-08-03",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-08-08",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-08-10",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-08-13",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-08-18",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-08-23",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-08-28",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-08-30",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-09-02",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-09-07",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-09-12",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-09-17",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-09-19",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-09-22",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-09-27",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-10-02",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-10-07",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-10-09",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-10-12",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-10-17",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-10-22",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-10-27",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-10-29",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-11-01",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-11-06",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-11-11",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-11-16",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-11-18",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-11-21",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-11-26",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-12-01",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-12-06",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-12-08",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-12-11",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-12-16",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-12-21",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-12-26",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-12-28",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-12-31",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-01-05",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-01-10",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-01-15",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-01-20",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-01-25",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-01-30",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-02-04",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-02-09",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-02-14",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-02-19",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-02-24",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-03-01",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-03-06",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-03-11",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-03-16",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-03-21",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-03-26",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-03-28",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2026-03-31",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-04-05",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-04-10",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-04-17",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2026-04-20",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-04-30",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-05-05",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-05-07",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2026-05-10",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-05-20",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-05-27",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2026-05-30",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-06-09",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-06-16",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2026-06-19",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-06-24",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-06-29",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-07-04",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-07-06",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2026-07-09",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-07-14",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-07-16",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2026-07-19",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-07-24",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-07-29",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-08-03",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-08-05",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2026-08-08",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-08-13",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-08-18",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-08-23",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-08-25",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2026-08-28",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-09-02",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-09-07",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-09-12",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-09-14",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2026-09-17",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-09-27",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-10-02",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-10-04",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2026-10-07",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-10-12",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-10-17",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-10-22",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-10-24",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2026-10-27",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-11-01",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-11-06",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-11-11",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-11-16",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-11-21",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-11-23",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2026-11-26",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-12-01",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-12-06",
+    "tiles": [
+     "T16QEJ"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   }
+  ],
+  "PR-01": [
+   {
+    "date": "2024-12-12",
+    "tiles": [
+     "T19QFA",
+     "T19QFV",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2024-12-17",
+    "tiles": [
+     "T19QFA",
+     "T19QGV",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2A",
+     "S2C"
+    ]
+   },
+   {
+    "date": "2024-12-22",
+    "tiles": [
+     "T19QFV",
+     "T19QGV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2024-12-27",
+    "tiles": [
+     "T19QFV",
+     "T19QFA",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-01-01",
+    "tiles": [
+     "T19QGV",
+     "T19QFV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-01-06",
+    "tiles": [
+     "T19QFA",
+     "T19QFV",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-01-11",
+    "tiles": [
+     "T19QFV",
+     "T19QFA",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-01-16",
+    "tiles": [
+     "T19QFA",
+     "T19QGV",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-01-21",
+    "tiles": [
+     "T19QGV",
+     "T19QFV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-01-26",
+    "tiles": [
+     "T19QFA",
+     "T19QGV",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-01-31",
+    "tiles": [
+     "T19QFV",
+     "T19QGV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-02-05",
+    "tiles": [
+     "T19QFV",
+     "T19QFA",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-02-10",
+    "tiles": [
+     "T19QFV",
+     "T19QGV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-02-15",
+    "tiles": [
+     "T19QGV",
+     "T19QFV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-02-20",
+    "tiles": [
+     "T19QFV",
+     "T19QGV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-02-25",
+    "tiles": [
+     "T19QFA",
+     "T19QGV",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-03-02",
+    "tiles": [
+     "T19QFV",
+     "T19QGV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-03-07",
+    "tiles": [
+     "T19QFA",
+     "T19QFV",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-03-12",
+    "tiles": [
+     "T19QGV",
+     "T19QFV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-03-17",
+    "tiles": [
+     "T19QGV",
+     "T19QFA",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-03-22",
+    "tiles": [
+     "T19QGV",
+     "T19QFA",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-03-27",
+    "tiles": [
+     "T19QFV",
+     "T19QFA",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-03-29",
+    "tiles": [
+     "T19QGV",
+     "T19QFV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-04-01",
+    "tiles": [
+     "T19QFA",
+     "T19QGV",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-04-06",
+    "tiles": [
+     "T19QGV",
+     "T19QFA",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-04-11",
+    "tiles": [
+     "T19QFA",
+     "T19QFV",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-04-16",
+    "tiles": [
+     "T19QFV",
+     "T19QFA",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-04-18",
+    "tiles": [
+     "T19QGV",
+     "T19QFA",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-04-21",
+    "tiles": [
+     "T19QGV",
+     "T19QFA",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-04-26",
+    "tiles": [
+     "T19QFA",
+     "T19QGV",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-05-01",
+    "tiles": [
+     "T19QFV",
+     "T19QFA",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-05-06",
+    "tiles": [
+     "T19QFA",
+     "T19QGV",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-05-08",
+    "tiles": [
+     "T19QFA",
+     "T19QGV",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-05-11",
+    "tiles": [
+     "T19QGV",
+     "T19QFV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-05-16",
+    "tiles": [
+     "T19QFA",
+     "T19QGV",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-05-21",
+    "tiles": [
+     "T19QFA",
+     "T19QGV",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-05-26",
+    "tiles": [
+     "T19QGV",
+     "T19QFA",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-05-28",
+    "tiles": [
+     "T19QFA",
+     "T19QGV",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-05-31",
+    "tiles": [
+     "T19QFV",
+     "T19QFA",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-06-05",
+    "tiles": [
+     "T19QGV",
+     "T19QFV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-06-10",
+    "tiles": [
+     "T19QFA",
+     "T19QFV",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-06-15",
+    "tiles": [
+     "T19QFA",
+     "T19QFV",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-06-17",
+    "tiles": [
+     "T19QGV",
+     "T19QFA",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-06-20",
+    "tiles": [
+     "T19QFV",
+     "T19QGV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-06-25",
+    "tiles": [
+     "T19QFV",
+     "T19QGV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-06-30",
+    "tiles": [
+     "T19QFV",
+     "T19QGV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-07-05",
+    "tiles": [
+     "T19QFA",
+     "T19QGV",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-07-07",
+    "tiles": [
+     "T19QGV",
+     "T19QFA",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-07-10",
+    "tiles": [
+     "T19QGV",
+     "T19QFV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-07-15",
+    "tiles": [
+     "T19QGV",
+     "T19QFA",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-07-20",
+    "tiles": [
+     "T19QFV",
+     "T19QFA",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-07-25",
+    "tiles": [
+     "T19QFA",
+     "T19QFV",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-07-27",
+    "tiles": [
+     "T19QFV",
+     "T19QGV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-07-30",
+    "tiles": [
+     "T19QFA",
+     "T19QGV",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-08-04",
+    "tiles": [
+     "T19QFA",
+     "T19QFV",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-08-09",
+    "tiles": [
+     "T19QFV",
+     "T19QGV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-08-14",
+    "tiles": [
+     "T19QFA",
+     "T19QFV",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-08-16",
+    "tiles": [
+     "T19QFV",
+     "T19QGV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-08-19",
+    "tiles": [
+     "T19QGV",
+     "T19QFA",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-08-24",
+    "tiles": [
+     "T19QGV",
+     "T19QFV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-08-29",
+    "tiles": [
+     "T19QFV",
+     "T19QGV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-09-03",
+    "tiles": [
+     "T19QFV",
+     "T19QFA",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-09-05",
+    "tiles": [
+     "T19QFA",
+     "T19QGV",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-09-08",
+    "tiles": [
+     "T19QFV",
+     "T19QGV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-09-13",
+    "tiles": [
+     "T19QGV",
+     "T19QFV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-09-18",
+    "tiles": [
+     "T19QFV",
+     "T19QGV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-09-23",
+    "tiles": [
+     "T19QFA",
+     "T19QGV",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-09-25",
+    "tiles": [
+     "T19QFV",
+     "T19QFA",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-09-28",
+    "tiles": [
+     "T19QGV",
+     "T19QFV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-10-03",
+    "tiles": [
+     "T19QFA",
+     "T19QGV",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-10-05",
+    "tiles": [
+     "T19QGV",
+     "T19QFA",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-10-08",
+    "tiles": [
+     "T19QGV",
+     "T19QFV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-10-13",
+    "tiles": [
+     "T19QFA",
+     "T19QGV",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-10-18",
+    "tiles": [
+     "T19QFV",
+     "T19QGV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-10-23",
+    "tiles": [
+     "T19QFV",
+     "T19QGV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-10-25",
+    "tiles": [
+     "T19QFV",
+     "T19QFA",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-10-28",
+    "tiles": [
+     "T19QGV",
+     "T19QFA",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-11-02",
+    "tiles": [
+     "T19QFA",
+     "T19QGV",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-11-07",
+    "tiles": [
+     "T19QGV",
+     "T19QFV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-11-12",
+    "tiles": [
+     "T19QGV",
+     "T19QFA",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-11-14",
+    "tiles": [
+     "T19QGV",
+     "T19QFA",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-11-17",
+    "tiles": [
+     "T19QFV",
+     "T19QFA",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-11-22",
+    "tiles": [
+     "T19QFA",
+     "T19QFV",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-11-27",
+    "tiles": [
+     "T19QFV",
+     "T19QFA",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-12-02",
+    "tiles": [
+     "T19QGV",
+     "T19QFV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-12-04",
+    "tiles": [
+     "T19QGV",
+     "T19QFV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-12-07",
+    "tiles": [
+     "T19QFA",
+     "T19QGV",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-12-12",
+    "tiles": [
+     "T19QFA",
+     "T19QFV",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-12-17",
+    "tiles": [
+     "T19QFV",
+     "T19QGV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-12-22",
+    "tiles": [
+     "T19QFA",
+     "T19QFV",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-12-24",
+    "tiles": [
+     "T19QGV",
+     "T19QFV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-12-27",
+    "tiles": [
+     "T19QFV",
+     "T19QGV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-01-01",
+    "tiles": [
+     "T19QGV",
+     "T19QFA",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-01-06",
+    "tiles": [
+     "T19QGV",
+     "T19QFV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-01-11",
+    "tiles": [
+     "T19QFV",
+     "T19QFA",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-01-16",
+    "tiles": [
+     "T19QFV",
+     "T19QGV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-01-21",
+    "tiles": [
+     "T19QGV",
+     "T19QFA",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-01-26",
+    "tiles": [
+     "T19QFV",
+     "T19QGV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-01-31",
+    "tiles": [
+     "T19QFV",
+     "T19QGV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-02-05",
+    "tiles": [
+     "T19QFA",
+     "T19QFV",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-02-10",
+    "tiles": [
+     "T19QGV",
+     "T19QFA",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-02-15",
+    "tiles": [
+     "T19QFA",
+     "T19QFV",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-02-20",
+    "tiles": [
+     "T19QFA",
+     "T19QFV",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-02-25",
+    "tiles": [
+     "T19QFV",
+     "T19QGV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-03-02",
+    "tiles": [
+     "T19QFV",
+     "T19QFA",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-03-07",
+    "tiles": [
+     "T19QFV",
+     "T19QGV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-03-12",
+    "tiles": [
+     "T19QFA",
+     "T19QFV",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-03-17",
+    "tiles": [
+     "T19QFV",
+     "T19QGV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-03-22",
+    "tiles": [
+     "T19QGV",
+     "T19QFV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-03-24",
+    "tiles": [
+     "T19QFV",
+     "T19QFA",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2026-03-27",
+    "tiles": [
+     "T19QFV",
+     "T19QFA",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-04-01",
+    "tiles": [
+     "T19QFA",
+     "T19QFV",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-04-06",
+    "tiles": [
+     "T19QGV",
+     "T19QFA",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-04-11",
+    "tiles": [
+     "T19QGV",
+     "T19QFV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-04-13",
+    "tiles": [
+     "T19QFA",
+     "T19QGV",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2026-04-16",
+    "tiles": [
+     "T19QGV",
+     "T19QFA",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-04-21",
+    "tiles": [
+     "T19QFV",
+     "T19QGV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-04-26",
+    "tiles": [
+     "T19QFV",
+     "T19QGV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-05-01",
+    "tiles": [
+     "T19QGV",
+     "T19QFA",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-05-03",
+    "tiles": [
+     "T19QFV",
+     "T19QFA",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2026-05-06",
+    "tiles": [
+     "T19QFA",
+     "T19QFV",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-05-11",
+    "tiles": [
+     "T19QGV",
+     "T19QFA",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-05-16",
+    "tiles": [
+     "T19QFA",
+     "T19QGV",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-05-21",
+    "tiles": [
+     "T19QFA",
+     "T19QGV",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-05-23",
+    "tiles": [
+     "T19QGV",
+     "T19QFA",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2026-05-26",
+    "tiles": [
+     "T19QGV",
+     "T19QFA",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-05-31",
+    "tiles": [
+     "T19QFA",
+     "T19QGV",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-06-05",
+    "tiles": [
+     "T19QFA",
+     "T19QGV",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-06-10",
+    "tiles": [
+     "T19QGV",
+     "T19QFA",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-06-12",
+    "tiles": [
+     "T19QFV",
+     "T19QGV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2026-06-15",
+    "tiles": [
+     "T19QFV",
+     "T19QFA",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-06-20",
+    "tiles": [
+     "T19QFA",
+     "T19QFV",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-06-25",
+    "tiles": [
+     "T19QGV",
+     "T19QFA",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-06-30",
+    "tiles": [
+     "T19QGV",
+     "T19QFA",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-07-02",
+    "tiles": [
+     "T19QFV",
+     "T19QFA",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2026-07-05",
+    "tiles": [
+     "T19QFV",
+     "T19QGV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-07-10",
+    "tiles": [
+     "T19QFV",
+     "T19QGV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-07-15",
+    "tiles": [
+     "T19QFV",
+     "T19QGV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-07-20",
+    "tiles": [
+     "T19QGV",
+     "T19QFV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-07-22",
+    "tiles": [
+     "T19QFV",
+     "T19QGV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2026-07-25",
+    "tiles": [
+     "T19QFA",
+     "T19QFV",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-07-30",
+    "tiles": [
+     "T19QFV",
+     "T19QFA",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-08-04",
+    "tiles": [
+     "T19QFA",
+     "T19QGV",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-08-09",
+    "tiles": [
+     "T19QFA",
+     "T19QGV",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-08-11",
+    "tiles": [
+     "T19QFA",
+     "T19QGV",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2026-08-14",
+    "tiles": [
+     "T19QGV",
+     "T19QFV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-08-19",
+    "tiles": [
+     "T19QGV",
+     "T19QFV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-08-24",
+    "tiles": [
+     "T19QFV",
+     "T19QFA",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-08-29",
+    "tiles": [
+     "T19QFV",
+     "T19QGV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-08-31",
+    "tiles": [
+     "T19QGV",
+     "T19QFA",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2026-09-03",
+    "tiles": [
+     "T19QGV",
+     "T19QFV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-09-08",
+    "tiles": [
+     "T19QFA",
+     "T19QFV",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-09-13",
+    "tiles": [
+     "T19QGV",
+     "T19QFA",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-09-18",
+    "tiles": [
+     "T19QFA",
+     "T19QGV",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-09-20",
+    "tiles": [
+     "T19QFA",
+     "T19QFV",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2026-09-23",
+    "tiles": [
+     "T19QFA",
+     "T19QFV",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-09-28",
+    "tiles": [
+     "T19QGV",
+     "T19QFA",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-10-03",
+    "tiles": [
+     "T19QFA",
+     "T19QFV",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-10-08",
+    "tiles": [
+     "T19QGV",
+     "T19QFV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-10-10",
+    "tiles": [
+     "T19QFA",
+     "T19QFV",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2026-10-13",
+    "tiles": [
+     "T19QFA",
+     "T19QFV",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-10-18",
+    "tiles": [
+     "T19QFV",
+     "T19QGV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-10-23",
+    "tiles": [
+     "T19QFA",
+     "T19QGV",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-10-28",
+    "tiles": [
+     "T19QFA",
+     "T19QGV",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-10-30",
+    "tiles": [
+     "T19QFV",
+     "T19QFA",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2026-11-02",
+    "tiles": [
+     "T19QGV",
+     "T19QFV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-11-07",
+    "tiles": [
+     "T19QFV",
+     "T19QFA",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-11-12",
+    "tiles": [
+     "T19QFV",
+     "T19QFA",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-11-19",
+    "tiles": [
+     "T19QGV",
+     "T19QFV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2026-11-22",
+    "tiles": [
+     "T19QFA",
+     "T19QFV",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-11-27",
+    "tiles": [
+     "T19QGV",
+     "T19QFV",
+     "T19QFA"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-12-02",
+    "tiles": [
+     "T19QFA",
+     "T19QFV",
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-12-07",
+    "tiles": [
+     "T19QGV",
+     "T19QFA",
+     "T19QFV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   }
+  ],
+  "PR-02": [
+   {
+    "date": "2024-12-12",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2024-12-17",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A",
+     "S2C"
+    ]
+   },
+   {
+    "date": "2024-12-22",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2024-12-27",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-01-01",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-01-06",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-01-11",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-01-16",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-01-21",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-01-26",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-01-31",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-02-05",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-02-10",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-02-15",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-02-20",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-02-25",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-03-02",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-03-07",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-03-12",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-03-17",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-03-22",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-03-27",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-03-29",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-04-01",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-04-06",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-04-11",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-04-16",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-04-18",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-04-21",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-04-26",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-05-01",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-05-06",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-05-08",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-05-11",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-05-16",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-05-21",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-05-26",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-05-28",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-05-31",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-06-05",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-06-10",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-06-15",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-06-17",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-06-20",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-06-25",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-06-30",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-07-05",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-07-07",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-07-10",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-07-15",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-07-20",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-07-25",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-07-27",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-07-30",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-08-04",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-08-09",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-08-14",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-08-16",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-08-19",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-08-24",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-08-29",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-09-03",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-09-05",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-09-08",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-09-13",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-09-18",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-09-23",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-09-25",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-09-28",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-10-03",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-10-05",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-10-08",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-10-13",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-10-18",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-10-23",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-10-25",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-10-28",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-11-02",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-11-07",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-11-12",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-11-14",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-11-17",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-11-22",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-11-27",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-12-02",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-12-04",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-12-07",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-12-12",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-12-17",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2025-12-22",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2025-12-24",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2025-12-27",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-01-01",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-01-06",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-01-11",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-01-16",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-01-21",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-01-26",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-01-31",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-02-05",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-02-10",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-02-15",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-02-20",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-02-25",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-03-02",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-03-07",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-03-12",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-03-17",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-03-22",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-03-24",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2026-03-27",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-04-01",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-04-06",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-04-11",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-04-13",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2026-04-16",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-04-21",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-04-26",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-05-01",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-05-03",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2026-05-06",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-05-11",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-05-16",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-05-21",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-05-23",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2026-05-26",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-05-31",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-06-05",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-06-10",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-06-12",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2026-06-15",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-06-20",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-06-25",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-06-30",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-07-02",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2026-07-05",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-07-10",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-07-15",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-07-20",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-07-22",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2026-07-25",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-07-30",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-08-04",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-08-09",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-08-11",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2026-08-14",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-08-19",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-08-24",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-08-29",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-08-31",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2026-09-03",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-09-08",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-09-13",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-09-18",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-09-20",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2026-09-23",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-09-28",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-10-03",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-10-08",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-10-10",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2026-10-13",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-10-18",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-10-23",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-10-28",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-10-30",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2026-11-02",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-11-07",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-11-12",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-11-19",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2A"
+    ]
+   },
+   {
+    "date": "2026-11-22",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-11-27",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   },
+   {
+    "date": "2026-12-02",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2B"
+    ]
+   },
+   {
+    "date": "2026-12-07",
+    "tiles": [
+     "T19QGV"
+    ],
+    "platforms": [
+     "S2C"
+    ]
+   }
+  ]
+ }
+}
