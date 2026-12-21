@@ -7,5 +7,3 @@ validation-runs/
 validation-runs.log
 validation-quiet.log
 __pycache__/
-s2-cache/
-s2-validate.log

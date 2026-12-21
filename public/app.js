@@ -652,7 +652,6 @@ function alertGeoJson(record, destination, radius) {
 async function alertsIndex() {
   const destinations = (await loadDestinations()).filter((d) => d.aoi_id);
   const entries = await Promise.all(destinations.map(async (destination) => ({ destination, alerts: await loadAlerts(destination.slug) })));
-  const validation = await loadValidation();
   setMeta("Alerts", "Sargassum alerts for our satellite-monitored areas: expected arrival date, arrival radius, volumes and where to place barriers.");
   mount(app, page(html`
     <section class="container section">
@@ -677,10 +676,6 @@ async function alertsIndex() {
               <div><dt>Arrival odds</dt><dd>${day.forecast.arrival_probability_pct}%</dd></div>
               <div><dt>Arrival radius</dt><dd>${radius ? `${radius.km} km` : "—"}</dd></div>
             </dl>
-            ${(() => {
-              const checked = validation.events.filter((e) => e.aoi_id === destination.aoi_id && e.kind !== "quiet" && ["seen", "not_seen"].includes(e.s2?.verdict));
-              return checked.length ? html`<p class="muted small">Past landings seen by satellite: ${checked.filter((e) => e.s2.verdict === "seen").length} of ${checked.length}</p>` : "";
-            })()}
             <p class="card-foot">As of ${shortDate(day.date)} · see full alert ${ARROW}</p>
           </a>`;
         })}
@@ -694,7 +689,7 @@ async function alertDetail(slug) {
   if (!destination?.aoi_id) return notFound();
   const params = new URLSearchParams(location.search);
   const plan = TIERS.some((t) => t.key === params.get("plan")) ? params.get("plan") : "enterprise";
-  const [alerts, { release }, validation] = await Promise.all([loadAlerts(slug, params.get("date")), loadOutlook(destination), loadValidation()]);
+  const [alerts, { release }] = await Promise.all([loadAlerts(slug, params.get("date")), loadOutlook(destination)]);
   if (!alerts) {
     mount(app, page(html`<section class="container section"><h1>${destination.name}</h1><p class="muted">No alerts published for this area yet.</p></section>`));
     return;
@@ -851,7 +846,6 @@ async function alertDetail(slug) {
           </div>
         </aside>
       </div>
-      ${satelliteCheck(validation, destination)}
     </section>`));
 
   drawAlertMap(document.getElementById("alert-map"), {
@@ -873,55 +867,6 @@ async function alertDetail(slug) {
       downloadFile(`${slug}-daily.csv`, "text/csv", [header, ...rows].map((row) => row.map(csvCell).join(",")).join("\n"));
     });
   }
-}
-
-
-const S2_VERDICTS = {
-  seen: { label: "Seen by satellite", icon: "✓", status: "forecast" },
-  not_seen: { label: "Not seen", icon: "○", status: "no_view" },
-  too_cloudy: { label: "Too cloudy", icon: "☁", status: "no_view" },
-  no_scene: { label: "No scene", icon: "–", status: "not_run" },
-};
-
-/** Reported landings (and clear periods) for this area, each checked against the nearest Sentinel-2 scenes and the drift model. */
-function satelliteCheck(validation, destination) {
-  const events = validation.events.filter((e) => e.aoi_id === destination.aoi_id).sort((a, b) => b.start_date.localeCompare(a.start_date));
-  if (!events.length) return "";
-  const checked = events.filter((e) => e.kind !== "quiet" && e.s2 && ["seen", "not_seen"].includes(e.s2.verdict));
-  const seen = checked.filter((e) => e.s2.verdict === "seen");
-  return html`
-    <div class="card alert-section s2-section">
-      <div class="row-between">
-        <div><h3>Past landings, checked by satellite</h3>
-          <p class="muted small">Landings reported in the news and by monitoring networks over the last two years, checked against our Sentinel-2 imagery (20 m) from 3 days either side.${checked.length ? ` Sargassum was visible for ${seen.length} of ${checked.length} reported landings with a clear view.` : ""}</p></div>
-        <span class="tag">Sentinel-2</span>
-      </div>
-      <div class="s2-list">
-        ${events.map((e) => {
-          const check = e.s2;
-          // For a reported clear period the question is reversed: did the satellite agree it was clear?
-          const verdict = !check ? null : e.kind === "quiet" && check.verdict === "not_seen" ? { label: "Clear confirmed", icon: "✓", status: "forecast" }
-            : e.kind === "quiet" && check.verdict === "seen" ? { label: "Sargassum seen nearby", icon: "!", status: "run_failed" }
-            : S2_VERDICTS[check.verdict];
-          const best = check?.best;
-          return html`
-          <div class="s2-row">
-            ${best?.quicklook ? html`<a class="s2-thumb" href="${best.quicklook}" target="_blank" rel="noopener" title="Open full image"><img src="${best.quicklook}" alt="Sentinel-2 image of ${destination.name} on ${shortDate(best.date)}, detected sargassum in orange" loading="lazy"></a>` : html`<div class="s2-thumb s2-thumb-empty">No image</div>`}
-            <div class="s2-body">
-              <p class="s2-when">${eventRange(e)} ${e.kind === "quiet" ? html`<span class="tag">Reported clear</span>` : ""}</p>
-              <p>${e.place}${e.severity ? html` · <b>${e.severity}</b>` : ""} <a class="small" href="${e.url}" target="_blank" rel="noopener">${e.source}</a></p>
-              <div class="s2-verdicts">
-                ${verdict ? html`<span class="pill verdict verdict-${verdict.status}"><b aria-hidden="true">${verdict.icon}</b>${verdict.label}</span>` : html`<span class="pill verdict verdict-not_run">Not checked yet</span>`}
-                ${best ? html`<span class="muted small">${shortDate(best.date)}: ${best.sargassum_km2} km² of sargassum, ${best.clear_water_pct}% of the water clear</span>` : ""}
-              </div>
-              ${e.result && e.result.verdict !== "not_run" ? html`<p class="muted small">Drift model: ${VERDICTS[e.result.verdict]?.label ?? e.result.verdict}${e.result.first_warning ? `, warned ${shortDate(e.result.first_warning.issued)}` : ""}</p>` : ""}
-              ${check?.scenes?.length > 1 ? html`<p class="muted small">All scenes: ${check.scenes.map((s) => `${shortDate(s.date)} ${s.clear_water_pct < 20 ? "cloudy" : `${s.sargassum_km2} km²`}`).join(" · ")}</p>` : ""}
-            </div>
-          </div>`;
-        })}
-      </div>
-      <p class="fine muted">Detection uses the floating algae index (FAI) from Sentinel-2 bands B04, B8A and B11, with cloud and land masked. Orange in the images marks detected sargassum. Shoreline pixels (60 m) are excluded. A landing counts as seen when at least 0.25 km² is detected in a scene with at least 20% of the water clear.</p>
-    </div>`;
 }
 
 // ------------------------------------------------------------------ track record
