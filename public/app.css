@@ -380,6 +380,15 @@ textarea { width: 100%; resize: vertical; background: var(--sage); border: 0; bo
 .split-bar span { display: flex; align-items: center; justify-content: center; white-space: nowrap; overflow: hidden; border-radius: 6px; }
 .split-bar span:first-child { background: var(--mint); }
 .split-bar span:last-child { background: var(--aqua); }
+.s2-section { margin-top: 16px; }
+.s2-list { display: grid; gap: 0; margin-top: 12px; }
+.s2-row { display: grid; grid-template-columns: 220px 1fr; gap: 18px; padding: 16px 0; border-top: 1px solid var(--forest-5); }
+.s2-thumb { display: block; border-radius: var(--radius-sm); overflow: hidden; background: #e4ecea; aspect-ratio: 3 / 2; }
+.s2-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.s2-thumb-empty { display: grid; place-items: center; color: var(--muted); font-size: .8rem; }
+.s2-body p { margin: 0 0 6px; }
+.s2-when { font-family: var(--font-head); font-weight: 700; }
+.s2-verdicts { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 6px 0; }
 .download-list { display: grid; gap: 8px; margin-top: 14px; }
 
 /* ------------------------------------------------ responsive */
@@ -389,7 +398,7 @@ textarea { width: 100%; resize: vertical; background: var(--sage); border: 0; bo
 }
 @media (max-width: 960px) {
   :root { --pad-m: 2.5rem; --pad-l: 3.5rem; --radius-lg: 2rem; }
-  .hero, .pilot, .biz-grid, .alerts-grid, .footer-slab, .faq-section { grid-template-columns: 1fr; }
+  .hero, .pilot, .biz-grid, .alerts-grid, .s2-row, .footer-slab, .faq-section { grid-template-columns: 1fr; }
   .map { height: 400px; }
   .grid-4 { grid-template-columns: repeat(2, 1fr); }
   .grid-3 { grid-template-columns: 1fr; }
