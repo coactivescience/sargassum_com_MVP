@@ -1,0 +1,130 @@
+{
+ "slug": "cabo-rojo-guanica",
+ "aoi_id": "PR-01",
+ "model": "CDS sargassum-analyze (detection, Lagrangian drift, alerts, bloom, cleanup)",
+ "detection": "VIIRS NFAI backfill (scripts/viirs_backfill_analyze.py)",
+ "placeholder": true,
+ "featured": "2026-07-30",
+ "days": [
+  {
+   "date": "2026-07-12",
+   "level": "none",
+   "severity": "low",
+   "landings": 0
+  },
+  {
+   "date": "2026-07-13",
+   "level": "none",
+   "severity": "low",
+   "landings": 8
+  },
+  {
+   "date": "2026-07-14",
+   "level": "none",
+   "severity": "low",
+   "landings": 0
+  },
+  {
+   "date": "2026-07-15",
+   "level": "warning",
+   "severity": "medium",
+   "landings": 8
+  },
+  {
+   "date": "2026-07-16",
+   "level": "warning",
+   "severity": "high",
+   "landings": 8
+  },
+  {
+   "date": "2026-07-17",
+   "level": "warning",
+   "severity": "medium",
+   "landings": 8
+  },
+  {
+   "date": "2026-07-18",
+   "level": "warning",
+   "severity": "medium",
+   "landings": 8
+  },
+  {
+   "date": "2026-07-19",
+   "level": "warning",
+   "severity": "high",
+   "landings": 8
+  },
+  {
+   "date": "2026-07-20",
+   "level": "warning",
+   "severity": "medium",
+   "landings": 7
+  },
+  {
+   "date": "2026-07-21",
+   "level": "warning",
+   "severity": "high",
+   "landings": 8
+  },
+  {
+   "date": "2026-07-22",
+   "level": "none",
+   "severity": "low",
+   "landings": 0
+  },
+  {
+   "date": "2026-07-23",
+   "level": "warning",
+   "severity": "medium",
+   "landings": 8
+  },
+  {
+   "date": "2026-07-24",
+   "level": "warning",
+   "severity": "high",
+   "landings": 8
+  },
+  {
+   "date": "2026-07-25",
+   "level": "warning",
+   "severity": "high",
+   "landings": 8
+  },
+  {
+   "date": "2026-07-26",
+   "level": "warning",
+   "severity": "medium",
+   "landings": 8
+  },
+  {
+   "date": "2026-07-27",
+   "level": "warning",
+   "severity": "high",
+   "landings": 8
+  },
+  {
+   "date": "2026-07-28",
+   "level": "warning",
+   "severity": "high",
+   "landings": 8
+  },
+  {
+   "date": "2026-07-29",
+   "level": "warning",
+   "severity": "medium",
+   "landings": 8
+  },
+  {
+   "date": "2026-07-30",
+   "level": "warning",
+   "severity": "medium",
+   "landings": 7
+  },
+  {
+   "date": "2026-07-31",
+   "level": "warning",
+   "severity": "medium",
+   "landings": 0
+  }
+ ]
+}
