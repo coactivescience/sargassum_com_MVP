@@ -1,0 +1,94 @@
+{
+ "slug": "cancun-hotel-zone",
+ "aoi_id": "MX-QR-01",
+ "model": "CDS sargassum-analyze (detection, Lagrangian drift, alerts, bloom, cleanup)",
+ "detection": "VIIRS NFAI backfill (scripts/viirs_backfill_analyze.py)",
+ "placeholder": true,
+ "featured": "2026-05-20",
+ "days": [
+  {
+   "date": "2026-05-08",
+   "level": "warning",
+   "severity": "medium",
+   "landings": 4
+  },
+  {
+   "date": "2026-05-09",
+   "level": "none",
+   "severity": "low",
+   "landings": 0
+  },
+  {
+   "date": "2026-05-10",
+   "level": "none",
+   "severity": "low",
+   "landings": 6
+  },
+  {
+   "date": "2026-05-11",
+   "level": "warning",
+   "severity": "medium",
+   "landings": 8
+  },
+  {
+   "date": "2026-05-12",
+   "level": "warning",
+   "severity": "high",
+   "landings": 8
+  },
+  {
+   "date": "2026-05-13",
+   "level": "warning",
+   "severity": "high",
+   "landings": 8
+  },
+  {
+   "date": "2026-05-14",
+   "level": "warning",
+   "severity": "medium",
+   "landings": 8
+  },
+  {
+   "date": "2026-05-15",
+   "level": "warning",
+   "severity": "medium",
+   "landings": 8
+  },
+  {
+   "date": "2026-05-16",
+   "level": "warning",
+   "severity": "medium",
+   "landings": 4
+  },
+  {
+   "date": "2026-05-17",
+   "level": "none",
+   "severity": "medium",
+   "landings": 0
+  },
+  {
+   "date": "2026-05-18",
+   "level": "warning",
+   "severity": "medium",
+   "landings": 8
+  },
+  {
+   "date": "2026-05-19",
+   "level": "watch",
+   "severity": "high",
+   "landings": 8
+  },
+  {
+   "date": "2026-05-20",
+   "level": "warning",
+   "severity": "medium",
+   "landings": 8
+  },
+  {
+   "date": "2026-05-21",
+   "level": "none",
+   "severity": "medium",
+   "landings": 8
+  }
+ ]
+}
