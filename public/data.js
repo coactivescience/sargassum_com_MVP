@@ -45,32 +45,3 @@ export function loadOutlook(destination) {
   }
   return outlooks.get(destination.slug);
 }
-
-/** Reported landings, drift-model results (absent until scripts/validate_drift.py has run) and Sentinel-2 scene dates. */
-export async function loadValidation() {
-  const optional = (url) => json(url).catch(() => null);
-  const [events, results, scenes] = await Promise.all([
-    json("/data/validation/events.json"),
-    optional("/data/validation/results.json"),
-    optional("/data/validation/sentinel2-scenes.json"),
-  ]);
-  const byId = new Map((results?.results ?? []).map((result) => [result.id, result]));
-  return {
-    events: events.events.map((event) => ({ ...event, result: byId.get(event.id) ?? null })),
-    generated: results?.generated ?? null,
-    method: results?.method ?? null,
-    scenes: scenes?.aois ?? {},
-  };
-}
-
-/** Model alert days for one destination: { index, day } for the chosen date (latest by default), or null if none published. */
-export async function loadAlerts(slug, date) {
-  try {
-    const index = await json(`/data/alerts/${slug}/index.json`);
-    const chosen = index.days.find((d) => d.date === (date ?? index.featured)) ?? index.days.at(-1);
-    const day = await json(`/data/alerts/${slug}/days/${chosen.date}.json`);
-    return { index, day };
-  } catch {
-    return null;
-  }
-}

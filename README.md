@@ -44,51 +44,6 @@ public/data/releases/<slug>/days/<latest>.json      day record for the release's
 "Sample data" badges. When the CDS data pull is done, replace a destination's
 folder with its real release and latest day file; the badge disappears for it.
 
-## Alerts (placeholder model outputs)
-
-`/alerts` and `/alerts/<slug>` show the CDS `sargassum-analyze` day records for
-the three AOIs as they will look in the product: expected arrival date and peak,
-arrival odds, arrival radius (the distance from the beach holding 90% of the
-model's forecast landings), daily share of mats reaching the site, drift map,
-cleanup crew timing and tonnes, bloom stage and biomass, species estimate,
-barrier (interception) points, landing points, history and downloads
-(CSV, GeoJSON, raw JSON). A "Preview as" switch shows each plan's sections
-(Free, Plus, Premium, Business, Enterprise); locked sections name the plan.
-
-The data is a replay of one past model run per AOI, exported by
-`python scripts/export_alerts.py` from `validation-runs/` into
-`public/data/alerts/<slug>/`. When the revised model publishes, replace those
-folders with its day records; the field names are the model's own.
-
-## Track record (drift-model validation)
-
-`/track-record` shows sargassum landings reported in public sources at the three
-AOIs (Dec 2024 – Dec 2026) against what the drift model forecast beforehand.
-
-```
-public/data/validation/events.json            reported landings, with sources and date confidence
-public/data/validation/sentinel2-scenes.json  Sentinel-2 L2A scene dates per AOI (from the CDS S3 inventory CSV)
-public/data/validation/results.json           drift-model verdicts, written by scripts/validate_drift.py
-```
-
-```sh
-node scripts/import-sentinel2-inventory.mjs <sargassum-all-acquired-products.csv>
-copernicusmarine login                 # once; the drift model pulls CMEMS data
-python scripts/validate_drift.py       # runs coactive_data_service's sargassum-analyze per event
-```
-
-For each event the script runs `sargassum-analyze` over the 10 days before the
-report, and counts the landing as forecast if a forecast issued 1–7 days ahead
-gave ≥ 30% arrival odds with the predicted onset or peak within 2 days. Raw
-runs land in `validation-runs/` (ignored) and are reused. Events with `"kind": "quiet"` are
-reported clear periods, scored for false alarms by the same test.
-
-The production detector reads CMEMS OLCI NFAI/MCI, whose archive only holds the
-last few months, so the backfill runs through `scripts/viirs_backfill_analyze.py`:
-the same CDS code with detection swapped to the VIIRS NFAI dataset (back to
-Nov 2024, NFAI only). Winds are skipped on Windows, so these drifts are
-currents-only.
-
 ## AOIs
 
 `aois/` holds the GeoJSON for the three CDS sites (PR-01 Cabo Rojo – Guánica,
