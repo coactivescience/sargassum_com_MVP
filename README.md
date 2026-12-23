@@ -54,6 +54,8 @@ cleanup crew timing and tonnes, bloom stage and biomass, species estimate,
 barrier (interception) points, landing points, history and downloads
 (CSV, GeoJSON, raw JSON). A "Preview as" switch shows each plan's sections
 (Free, Plus, Premium, Business, Enterprise); locked sections name the plan.
+Visitors see Free; the switch appears only with `?preview=1`. This gating is
+client-side only, so the data files stay publicly readable.
 
 The data is a replay of one past model run per AOI, exported by
 `python scripts/export_alerts.py` from `validation-runs/` into
@@ -93,8 +95,8 @@ currents-only.
 
 `aois/` holds the GeoJSON for the three CDS sites (PR-01 Cabo Rojo – Guánica,
 PR-02 Ponce – Guayanilla, MX-QR-01 Cancún Hotel Zone) and the notes for
-onboarding them. See `aois/README.md`. They are drawn on the home map and on
-their beach pages as "Satellite-monitored" coverage.
+onboarding them. See `aois/README.md`. They are drawn on the home map as
+"Satellite-monitored" coverage. Their beach pages show the arrival radius.
 
 ## Not wired yet
 

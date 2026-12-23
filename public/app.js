@@ -55,7 +55,7 @@ function header() {
         </nav>
         <div class="header-actions">
           <a class="btn btn-ghost btn-sm" href="/signup" data-link>Sign up</a>
-          <a class="btn btn-dark btn-sm" href="/#alerts" data-link>Get free alerts</a>
+          <a class="btn btn-dark btn-sm" href="/signup?plan=free" data-link>Get free alerts</a>
         </div>
       </div>
     </header>`;
@@ -292,7 +292,7 @@ const distanceKm = (a, b) => {
 async function beach(slug) {
   const destination = await findDestination(slug);
   if (!destination) return notFound();
-  const { outlook, release, sample } = await loadOutlook(destination);
+  const { outlook, sample } = await loadOutlook(destination);
   if (!outlook) {
     mount(app, page(html`<section class="container narrow section"><h1>${destination.name}</h1><p class="muted">The outlook for this beach is unavailable right now.</p></section>`));
     return;
@@ -300,7 +300,8 @@ async function beach(slug) {
   setMeta(`${destination.name} sargassum forecast`, `Today ${outlook.today.status.label.toLowerCase()} at ${destination.name}, ${destination.region}. Sargassum outlook for the next 3 days free, 21 days with Plus.`);
   const others = await withOutlooks((await loadDestinations()).filter((d) => d.slug !== slug));
   const clearNearby = others.filter((entry) => entry.outlook?.today.status.key === "clear" && distanceKm(destination, entry.destination) < 400).length;
-  const maxOdds = Math.max(1, ...outlook.days.map((d) => d.odds));
+  const alerts = destination.aoi_id ? await loadAlerts(slug) : null;
+  const radius = alerts && arrivalRadius(destination, alerts.day);
 
   mount(app, page(html`
     <section class="container narrow beach-page">
@@ -310,6 +311,9 @@ async function beach(slug) {
         ${sampleBadge(sample)}
       </div>
       <h1>${destination.name}</h1>
+      <p>${alerts
+        ? html`<a class="btn btn-dark" href="/alerts/${slug}" data-link>View alerts ${ARROW}</a>`
+        : html`<a class="btn btn-ghost" href="/alerts" data-link>See areas with alerts ${ARROW}</a> <span class="muted small">No alerts for this beach yet.</span>`}</p>
 
       <div class="card today-card">
         <div class="seascape-wrap">${seascape(outlook.today.status.key)}</div>
@@ -325,7 +329,7 @@ async function beach(slug) {
         <div class="row-between"><h3>Next 21 days</h3><span class="badge badge-plus">Plus</span></div>
         <div class="locked">
           <div class="locked-bars" aria-hidden="true">
-            ${outlook.days.map((d) => html`<span style="height:${Math.round((d.odds / maxOdds) * 100)}%"></span>`)}
+            ${outlook.days.map((_, i) => html`<span style="height:${30 + ((i * 37) % 60)}%"></span>`)}
           </div>
           <div class="locked-overlay">${LOCK}<span>Day-by-day arrival odds and the day it clears</span></div>
         </div>
@@ -348,17 +352,17 @@ async function beach(slug) {
         ${ARROW}
       </a>
 
-      ${destination.aoi_id ? html`
+      ${alerts ? html`
       <div class="card coverage">
-        <div class="row-between"><h3>Satellite-monitored area</h3><span class="tag tag-mint">${destination.aoi_id}</span></div>
-        <p class="muted small">We track every patch inside the shaded area daily and follow what's drifting toward it.</p>
+        <div class="row-between"><h3>Arrival radius</h3><span class="badge badge-sample">Placeholder data</span></div>
+        <p class="muted small">${radius ? `90% of forecast landings are within ${radius.km} km of the beach` : "No landings forecast"}, as of ${shortDate(alerts.day.date)}.</p>
         <div class="beach-map" id="beach-map"></div>
       </div>` : ""}
 
       <p class="fine muted">Free shows today and the next 3 days for the whole zone. Forecasts are probabilities.${sample ? " Sample data for the concept." : ""}</p>
     </section>`));
 
-  if (destination.aoi_id) drawBeachMap(document.getElementById("beach-map"), { destination, outlook, release });
+  if (alerts) drawBeachMap(document.getElementById("beach-map"), { destination, outlook, radiusKm: radius?.km });
 
   document.getElementById("alert-form").addEventListener("submit", (event) => {
     event.preventDefault();
@@ -379,7 +383,11 @@ async function destinationsPage() {
     <section class="container section">
       <p class="eyebrow">Coverage</p>
       <h1 class="page-title">Destinations</h1>
-      <div class="grid grid-4">${entries.map(beachCard)}</div>
+      <div class="grid grid-4">${entries.map((entry) => html`
+        <div class="destination-item">
+          ${beachCard(entry)}
+          ${entry.destination.aoi_id ? html`<a class="btn btn-ghost btn-sm" href="/alerts/${entry.destination.slug}" data-link>View alerts ${ARROW}</a>` : ""}
+        </div>`)}</div>
     </section>`));
 }
 
@@ -693,7 +701,9 @@ async function alertDetail(slug) {
   const destination = await findDestination(slug);
   if (!destination?.aoi_id) return notFound();
   const params = new URLSearchParams(location.search);
-  const plan = TIERS.some((t) => t.key === params.get("plan")) ? params.get("plan") : "enterprise";
+  // There are no accounts yet, so everyone is a Free visitor. Other plans can only be previewed with ?preview=1 (demos).
+  const preview = params.get("preview") === "1";
+  const plan = preview && TIERS.some((t) => t.key === params.get("plan")) ? params.get("plan") : "free";
   const [alerts, { release }, validation] = await Promise.all([loadAlerts(slug, params.get("date")), loadOutlook(destination), loadValidation()]);
   if (!alerts) {
     mount(app, page(html`<section class="container section"><h1>${destination.name}</h1><p class="muted">No alerts published for this area yet.</p></section>`));
@@ -724,10 +734,11 @@ async function alertDetail(slug) {
       </div>
 
       <div class="alerts-controls">
+        ${preview ? html`
         <div class="segmented" role="group" aria-label="Preview the page as a plan">
           <span class="mono">Preview as</span>
           ${TIERS.map((t) => html`<a href="${link({ plan: t.key })}" data-link class="${t.key === plan ? "active" : ""}" ${t.key === plan ? html`aria-current="true"` : ""}>${t.label}</a>`)}
-        </div>
+        </div>` : ""}
         <label class="date-pick">
           <span class="mono">As of</span>
           <select id="alert-date">${index.days.map((d) => html`<option value="${d.date}" ${d.date === day.date ? "selected" : ""}>${shortDate(d.date)} · ${alertLevel(d.level).label}</option>`)}</select>
@@ -740,9 +751,11 @@ async function alertDetail(slug) {
           <div><p>Expected arrival</p><strong>${onsetDate ? shortDate(onsetDate) : "None in 7 days"}</strong><p>${onsetDate ? `In about ${forecast.days_until_impact} ${forecast.days_until_impact === 1 ? "day" : "days"}${peakDate ? ` · peak ${weekday(peakDate)}` : ""}` : "Nothing forecast to reach the site"}</p></div>
           <div><p>Arrival odds</p><strong>${forecast.arrival_probability_pct}%</strong><p>That detected mats reach the site within ${forecast.horizon_days} days</p></div>
           <div><p>Arrival radius</p><strong>${radius ? `${radius.km} km` : "—"}</strong><p>${radius ? `90% of forecast landings within this distance of the beach (farthest ${radius.farthestKm} km)` : "No landings forecast"}</p></div>
-          <div><p>Arriving</p><strong>${alert.evidence?.arriving_km2 != null ? `${alert.evidence.arriving_km2} km²` : "—"}</strong><p>Of ${day.coverage_km2} km² detected offshore</p></div>
+          <div><p>Arriving</p>${tierRank(plan) >= tierRank("premium")
+            ? html`<strong>${alert.evidence?.arriving_km2 != null ? `${alert.evidence.arriving_km2} km²` : "—"}</strong><p>Of ${day.coverage_km2} km² detected offshore</p>`
+            : html`<p>${LOCK} Included with Premium</p>`}</div>
         </div>
-        <p class="alert-message">${alert.message}</p>
+        ${tierRank(plan) >= tierRank("premium") ? html`<p class="alert-message">${alert.message}</p>` : ""}
       </div>
 
       <div class="alerts-grid">
@@ -841,7 +854,7 @@ async function alertDetail(slug) {
           </div>`)}
 
           <div class="card alert-section">
-            <h3>Data quality</h3>
+            <h3>Observation conditions</h3>
             <dl class="alert-facts stacked">
               <div><dt>Cloud cover</dt><dd>${day.cloud_cover_pct}%</dd></div>
               <div><dt>Clear ocean seen</dt><dd>${day.valid_pct}% · ${day.data_quality}</dd></div>
@@ -1082,11 +1095,15 @@ function signUp() {
         <select id="signup-plan" name="plan">${SIGNUP_PLANS.map((p) => html`<option ${p === chosen ? html`selected` : ""}>${p}</option>`)}</select>
         <label for="signup-org">Company or property <span class="muted">(optional)</span></label>
         <input id="signup-org" name="org" autocomplete="organization">
+        <p class="muted small" id="free-note" ${chosen === "Free" ? "" : html`hidden`}>The Free plan needs no card or payment details.</p>
         <button class="btn btn-dark btn-block" type="submit">Sign up</button>
       </form>
       <p class="muted small">Already have an account? <a href="/signin" data-link>Sign in</a>. Questions? <a href="mailto:${COMPANY.email}">${COMPANY.email}</a></p>
     </section>`));
 
+  document.getElementById("signup-plan").addEventListener("change", (event) => {
+    document.getElementById("free-note").hidden = event.target.value !== "Free";
+  });
   // No account database yet: hand the request to Coactive by email.
   document.getElementById("signup-form").addEventListener("submit", (event) => {
     event.preventDefault();
