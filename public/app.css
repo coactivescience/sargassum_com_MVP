@@ -374,7 +374,13 @@ textarea { width: 100%; resize: vertical; background: var(--sage); border: 0; bo
 .bar-locked { background: repeating-linear-gradient(135deg, var(--forest-10) 0 6px, transparent 6px 12px); }
 .alert-map { height: 380px; border-radius: var(--radius-sm); overflow: hidden; margin-top: 12px; background: #e4ecea; }
 .map-key { display: flex; flex-wrap: wrap; gap: 6px 4px; margin-top: 10px; font-size: .8rem; }
-.key-radius { display: inline-block; width: 12px; height: 12px; border-radius: 50%; border: 2px solid #b4471f; background: #b4471f14; margin-right: 6px; }
+.key-radius { display: inline-block; width: 12px; height: 12px; border-radius: 50%; border: 2px solid #6a2c91; background: #6a2c911a; margin-right: 6px; }
+.map-key .dot-spot { background: #e8890c; }
+.map-key .dot-heavy { background: #d7191c; }
+.map-key .dot-clear { background: #1f6fd1; }
+.destination-item { display: flex; flex-direction: column; gap: 8px; }
+.destination-item .beach-card { flex: 1; }
+.coverage .btn { margin-top: 12px; }
 .key-path { display: inline-block; width: 18px; border-top: 2px dashed var(--forest); opacity: .6; margin-right: 6px; }
 .split-bar { display: flex; height: 30px; margin: 14px 0 6px; font-size: .72rem; font-weight: 600; gap: 2px; }
 .split-bar span { display: flex; align-items: center; justify-content: center; white-space: nowrap; overflow: hidden; border-radius: 6px; }
